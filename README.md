@@ -1,7 +1,7 @@
 # Dataset Preparation Documentation
 
 This repository documents the data preparation, cleanup, and organization processes used for the smartphone-motion capture biometric authentication research dataset.
-Details on this dataset can be found at: [NYIT Smartphone Activity Dataset](https://www.nyit-lamp.com/dataset/dataset4/).
+Details about the collection, organization, and nuances of this dataset, along with the dataset itself (publicly available), can be found at: [NYIT Smartphone Activity Dataset](https://www.nyit-lamp.com/dataset/dataset4/).
 
 **Note:** This repository serves as documentation of the dataset preparation methodology. It is separate from the main authentication pipeline and is provided for transparency and reproducibility purposes.
 
