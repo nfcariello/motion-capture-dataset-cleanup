@@ -1,0 +1,644 @@
+User ID: 307, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 1297, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "12-24-2021-2-29-ID_1297" under "Walk and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1263, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "2021-11-30-11-12-1263" under "Sit and Swipe" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1255, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "11-30-2021-8-24-ID_1255" under "Sit and Write" in Session 2. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv', 'Gyroscope.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "11-30-2021-8-30-ID_1255" under "Walk and Write" in Session 2. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 331, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Sit and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 34 Day 129 sit and swipe.csv', 'Cell Young 34 Day 128 sit and swipe.csv', 'Cell Young 34 Day 123 sit and swipe.csv', 'Cell Young 34 Day 122 sit and swipe.csv', 'Cell Young 34 Day 127 sit and swipe.csv', 'Cell Young 34 Day 121 sit and swipe.csv', 'Cell Young 34 Day 120 sit and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 34 Day 228 walk and swipe.csv', 'Cell Young 34 Day 226 walk and swipe.csv', 'Cell Young 34 Day 220 walk and swipe.csv', 'Cell Young 34 Day 222 walk and swipe.csv', 'Cell Young 34 Day 221 walk and swipe.csv', 'Cell Young 34 Day 227 walk and swipe.csv', 'Cell Young 34 Day 219 walk and swipe.csv']
+
+User ID: 1404, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1206, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 166, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 1230, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 133, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 1: ['2-21-2020-10-16-ID_0133']
+• Missing "Accelerometer.csv" in "2-21-2020-10-16-ID_0133" under "Sit and Write" in Session 1. Found files: ['Keystrokes.csv', 'Gyroscope.csv']
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 1: ['2-21-2020-10-28-ID_0133']
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 1057, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "xtratrials" under "Sit and Swipe" in Session 1. Found files: ['2020-12-15-15-11-1057']
+• Missing "Accelerometer.csv" in "xtratrials" under "Sit and Swipe" in Session 1. Found files: ['2020-12-15-15-11-1057']
+• Missing "Gyroscope.csv" in "xtratrials" under "Sit and Swipe" in Session 1. Found files: ['2020-12-15-15-11-1057']
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Sit and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 41 Day 106 sit and swipe.csv', 'Cell Young 41 Day 107 sit and swipe.csv', 'Cell Young 41 Day 104 sit and swipe.csv', 'Cell Young 41 Day 105 sit and swipe.csv', 'Cell Young 41 Day 111 sit and swipe.csv', 'Cell Young 41 Day 117 SIT and swipe.csv', 'Cell Young 41 Day 112 sit and swipe.csv']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 41 Day 220 walk and swipe.csv', 'Cell Young 41 Day 228 walk and swipe.csv', 'Cell Young 41 Day 226 Walk and swipe.csv', 'Cell Young 41 Day 227 walk and swipe.csv', 'Cell Young 41 Day 219 walk and swipe.csv', 'Cell Young 41 Day 222 walk and swipe.csv', 'Cell Young 41 Day 221 walk and swipe.csv']
+
+User ID: 158, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1032, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 39 Day 112 walk and swipe.csv', 'Cell Young 39 Day 111 walk and swipe.csv', 'Cell Young 39 Day 107 walk and swipe.csv', 'Cell Young 39 Day 104 walk and swipe.csv', 'Cell Young 39 Day 105 walk and swipe.csv', 'Cell Young 39 Day 106 walk and swipe.csv', 'Cell Young 39 Day 113 walk and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 39 Day 230 walk and swipe.csv', 'Cell Young 39 Day 225 walk and swipe.csv', 'Cell Young 39 Day 224 walk and swipe.csv', 'Cell Young 39 Day 229 walk and swipe.csv', 'Cell Young 39 Day 231 walk and swipe.csv', 'Cell Young 39 Day 221 walk and swipe.csv', 'Cell Young 39 Day 222 walk and swipe.csv']
+
+User ID: 364, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 37 Day 120 walk and swipe.csv', 'Cell Young 37 Day 128 walk and swipe.csv', 'Cell Young 37 Day 126 walk and swipe.csv', 'Cell Young 37 Day 127 walk and swipe.csv', 'Cell Young 37 Day 119 walk and swipe.csv', 'Cell Young 37 Day 122 walk and swipe.csv', 'Cell Young 37 Day 121 walk and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 37 Day 212 walk and swipe.csv', 'Cell Young 37 Day 214 walk and swipe.csv', 'Cell Young 37 Day 207 walk and swipe.csv', 'Cell Young 37 Day 206 walk and swipe.csv', 'Cell Young 37 Day 205 walk and swipe.csv', 'Cell Young 37 Day 208 walk and swipe.csv', 'Cell Young 37 Day 213 walk and swipe.csv']
+
+User ID: 216, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1149, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1388, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 273, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "xtratrials" under "Sit and Swipe" in Session 1. Found files: ['2020-11-16-11-29-0273']
+• Missing "Accelerometer.csv" in "xtratrials" under "Sit and Swipe" in Session 1. Found files: ['2020-11-16-11-29-0273']
+• Missing "Gyroscope.csv" in "xtratrials" under "Sit and Swipe" in Session 1. Found files: ['2020-11-16-11-29-0273']
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 083, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Sit and Write" in Session 2. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Missing "Walk and Write" in Session 2. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and swipe', 'Sit and Swipe']
+
+User ID: 1321, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1115, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1123, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-8-2021-9-46-ID_1123" under "Walk and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 281, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 30 Day 110 walk and swipe.csv', 'Cell Young 30 Day 108 walk and swipe.csv', 'Cell Young 30 Day 115 walk and swipe.csv', 'Cell Young 30 Day 114 walk and swipe.csv', 'Cell Young 30 Day 109 walk and swipe.csv', 'Cell Young 30 Day 107 walk and swipe.csv', 'Cell Young 30 Day 117 walk and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 257, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 27 Day 105 walk and swipe.csv', 'Cell Young 27 Day 106 walk and swipe.csv', 'Cell Young 27 Day 113 walk and swipe.csv', 'Cell Young 27 Day 112 walk and swipe.csv', 'Cell Young 27 Day 111 walk and swipe.csv', 'Cell Young 27 Day 107 walk and swipe.csv', 'Cell Young 27 Day 104 walk and swipe.csv']
+• In "Sit and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 27 Day 110 sit and swipe.csv', 'Cell Young 27 Day 115 sit and swipe.csv', 'Cell Young 27 Day 109 sit and swipe.csv', 'Cell Young 27 Day 108 sit and swipe.csv', 'Cell Young 27 Day 117 sit and swipe.csv', 'Cell Young 27 Day 116 sit and swipe.csv', 'Cell Young 27 Day 118 sit and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 091, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Sit and Write" in Session 2. Found folders: ['.DS_Store', 'Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Missing "Walk and Write" in Session 2. Found folders: ['.DS_Store', 'Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 406, Overall Status: Fail
+Issues:
+• Missing "Gyroscope.csv" in "1-13-2020_11-20-ID_0406" under "Sit and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Keystrokes.csv', 'Accelerometer.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-13-2020_11-15-ID_0406" under "Sit and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Gyroscope.csv']
+• Missing "Accelerometer.csv" in "1-13-2020_11-15-ID_0406" under "Sit and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Gyroscope.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-13-2020_11-23-ID_0406" under "Sit and Write" in Session 1. Found files: ['Accelerometer.csv']
+• Missing "Gyroscope.csv" in "1-13-2020_11-23-ID_0406" under "Sit and Write" in Session 1. Found files: ['Accelerometer.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-13-2020_11-22-ID_0406" under "Sit and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "Accelerometer.csv" in "1-13-2020_11-13-ID_0406" under "Sit and Write" in Session 1. Found files: ['Keystrokes.csv', 'Gyroscope.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-13-2020_11-16-ID_0406" under "Walk and Write" in Session 1. Found files: ['Gyroscope.csv']
+• Missing "Accelerometer.csv" in "1-13-2020_11-16-ID_0406" under "Walk and Write" in Session 1. Found files: ['Gyroscope.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-13-2020_11-29-ID_0406" under "Walk and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv', 'Gyroscope.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-13-2020_11-18-ID_0406" under "Walk and Write" in Session 1. Found files: []
+• Missing "Accelerometer.csv" in "1-13-2020_11-18-ID_0406" under "Walk and Write" in Session 1. Found files: []
+• Missing "Gyroscope.csv" in "1-13-2020_11-18-ID_0406" under "Walk and Write" in Session 1. Found files: []
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-13-2020_11-19-ID_0406" under "Walk and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv']
+• Missing "Gyroscope.csv" in "1-13-2020_11-19-ID_0406" under "Walk and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv']
+• Missing "Gyroscope.csv" in "1-13-2020_11-25-ID_0406" under "Walk and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Keystrokes.csv', 'Accelerometer.csv']
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Sit and Write" in Session 2. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and swipe']
+• Missing "Walk and Write" in Session 2. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1305, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1164, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Swipe" under Session 1, found 0: []
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 232, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1131, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1107, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-4-2021-8-34-ID_1107" under "Sit and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 4: ['6-4-2021-8-37-ID_1107', '6-4-2021-8-40-ID_1107', '6-4-2021-8-39-ID_1107', '6-4-2021-8-38-ID_1107']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-11-2021-9-48-ID_1107" under "Walk and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1198, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "7-6-2021-10-47-ID_1198" under "Sit and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 174, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 20 Day 227 walk and swipe.csv', 'Cell Young 20 Day 219 walk and swipe.csv', 'Cell Young 20 Day 222 walk and swipe.csv', 'Cell Young 20 Day 221 walk and swipe.csv', 'Cell Young 20 Day 220 walk and swipe.csv', 'Cell Young 20 Day 228 walk and swipe.csv', 'Cell Young 20 Day 226 walk and swipe.csv']
+
+User ID: 1222, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "7-2-2021-6-9-ID_1222" under "Sit and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv', 'Gyroscope.csv']
+• Missing "Accelerometer.csv" in "7-2-2021-6-13-ID_1222" under "Sit and Write" in Session 1. Found files: ['Keystrokes.csv']
+• Missing "Gyroscope.csv" in "7-2-2021-6-13-ID_1222" under "Sit and Write" in Session 1. Found files: ['Keystrokes.csv']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-25-2021-8-13-ID_1222" under "Walk and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 3111, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 5: ['6-20-2019-15-18-ID_3111', '6-20-2019-15-27-ID_3111', '6-20-2019-15-21-ID_3111', '6-20-2019-15-20-ID_3111', '6-20-2019-15-30-ID_3111']
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 1214, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-22-2021-9-3-ID_1214" under "Sit and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1081, Overall Status: Fail
+Issues:
+• Missing "Sit and Write" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Walk and Write" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing Session 2 directory. Found folders: ['Session 1 new']
+
+User ID: 323, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Sit and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 33 Day 105 sit and swipe.csv', 'Cell Young 33 Day 104 sit and swipe.csv', 'Cell Young 33 Day 107 sit and swipe.csv', 'Cell Young 33 Day 113 sit and swipe.csv', 'Cell Young 33 Day 112 sit and swipe.csv', 'Cell Young 33 Day 114 sit and swipe.csv', 'Cell Young 33 Day 108 sit and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 33 day 226 walk and swipe.csv', 'Cell Young 33 day 225 walk and swipe.csv', 'Cell Young 33 day 223 walk and swipe.csv', 'Cell Young 33 day 230 walk and swipe.csv', 'Cell Young 33 day 231 walk and swipe.csv', 'Cell Young 33 day 232 walk and swipe.csv', 'Cell Young 33 day 224 walk and swipe.csv']
+
+User ID: 1420, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 315, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1271, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "12-3-2021-5-21-ID_1271" under "Sit and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 349, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1248, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1073, Overall Status: Fail
+Issues:
+• Missing "Sit and Write" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Walk and Write" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing Session 2 directory. Found folders: ['Session 1 new']
+
+User ID: 117, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 1: ['2-19-2020-10-26-ID_0117']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "2-19-2020-10-26-ID_0117" under "Sit and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1099, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-4-2021-5-50-ID_1099" under "Walk and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-4-2021-5-54-ID_1099" under "Walk and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 10402, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Sit and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 40 Day 213 sit and swipe.csv', 'Cell Young 40 Day 212 sit and swipe.csv', 'Cell Young 40 Day 211 sit and swipe.csv', 'Cell Young 40 Day 205 sit and swipe.csv', 'Cell Young 40 Day 204 sit and swipe.csv', 'Cell Young 40 Day 207 sit and swipe.csv', 'Cell Young 40 Day 206 sit and swipe.csv']
+
+User ID: 109, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Sit and Write" in Session 2. Found folders: ['.DS_Store', 'Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Missing "Walk and Write" in Session 2. Found folders: ['.DS_Store', 'Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1438, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing Session 2 directory. Found folders: ['Session 1 new']
+
+User ID: 190, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "xtratrials" under "Sit and Swipe" in Session 2. Found files: ['2020-11-23-8-51-0190']
+• Missing "Accelerometer.csv" in "xtratrials" under "Sit and Swipe" in Session 2. Found files: ['2020-11-23-8-51-0190']
+• Missing "Gyroscope.csv" in "xtratrials" under "Sit and Swipe" in Session 2. Found files: ['2020-11-23-8-51-0190']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "xtratrials" under "Walk and Swipe" in Session 2. Found files: ['2020-11-23-8-40-0190']
+• Missing "Accelerometer.csv" in "xtratrials" under "Walk and Swipe" in Session 2. Found files: ['2020-11-23-8-40-0190']
+• Missing "Gyroscope.csv" in "xtratrials" under "Walk and Swipe" in Session 2. Found files: ['2020-11-23-8-40-0190']
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 356, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 36 day 106 walk and swipe.csv', 'Cell Young 36 day 105 walk and swipe.csv', 'Cell Young 36 day 113 walk and swipe.csv', 'Cell Young 36 day 111 walk and swipe.csv', 'Cell Young 36 day 112 walk and swipe.csv', 'Cell Young 36 day 104 walk and swipe.csv', 'Cell Young 36 day 107 walk and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 36 Day 227 walk and swipe.csv', 'Cell Young 36 Day 219 walk and swipe.csv', 'Cell Young 36 Day 222 walk and swipe.csv', 'Cell Young 36 Day 221 walk and swipe.csv', 'Cell Young 36 Day 220 walk and swipe.csv', 'Cell Young 36 Day 228 walk and swipe.csv', 'Cell Young 36 Day 226 walk and swipe.csv']
+
+User ID: 1065, Overall Status: Fail
+Issues:
+• Missing "Sit and Write" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Walk and Swipe" under Session 1, found 4: ['2021-5-12-17-9-1065', '2021-5-12-17-3-1065', '2021-5-12-17-2-1065', '2021-5-12-17-1-1065']
+• Missing "Walk and Write" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Swipe', 'Sit and Swipe']
+• Missing Session 2 directory. Found folders: ['Session 1 new']
+
+User ID: 1313, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 042, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 1172, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "7-6-2021-9-4-ID_1172" under "Walk and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 224, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1347, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "1-12-2022-19-42-ID:1347" under "Walk and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', '.DS_Store', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 075, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 240, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Sit and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 26 Day 107 sit and swipe.csv', 'Cell Young 26 Day 116 sit and swipe.csv', 'Cell Young 26 Day 113 sit and swipe.csv', 'Cell Young 26 Day 108 sit and swipe.csv', 'Cell Young 26 Day 114 sit and swipe.csv', 'Cell Young 26 Day 109 sit and swipe.csv', 'Cell Young 26 Day 115 sit and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 2, expected 6 files, found 8: ['Cell Young 26 Day 211 walk and swipe.csv', 'Cell Young 26 Day 217 walk and swipe.csv', 'Cell Young 26 Day 209 walk and swipe.csv', 'Cell Young 26 Day 208 walk and swipe.csv', 'Cell Young 26 Day 218 walk and swipe.csv', 'Cell Young 26 Day 215 walk and swipe.csv', 'Cell Young 26 Day 216 walk and swipe.csv', 'Cell Young 26 Day 210 walk and swipe.csv']
+• In "Sit and Swipe" under "z_Motion" in Session 2, expected 6 files, found 7: ['Cell Young 26 Day 205 sit and swipe.csv', 'Cell Young 26 Day 204 sit and swipe.csv', 'Cell Young 26 Day 207 sit and swipe.csv', 'Cell Young 26 Day 206 sit and swipe.csv', 'Cell Young 26 Day 213 sit and swipe.csv', 'Cell Young 26 Day 212 sit and swipe.csv', 'Cell Young 26 Day 214 sit and swipe.csv']
+
+User ID: 1180, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Walk and Swipe" under Session 1, found 0: []
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-22-2021-12-56-ID_1180" under "Walk and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 026, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "2020-1-24_9-16_ID_0026" under "Sit and Swipe" in Session 2. Found files: ['Face-Tracking-Data.csv']
+• Missing "Accelerometer.csv" in "2020-1-24_9-16_ID_0026" under "Sit and Swipe" in Session 2. Found files: ['Face-Tracking-Data.csv']
+• Missing "Gyroscope.csv" in "2020-1-24_9-16_ID_0026" under "Sit and Swipe" in Session 2. Found files: ['Face-Tracking-Data.csv']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and swipe']
+
+User ID: 1370, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 2147, Overall Status: Fail
+Issues:
+• Missing "Sit and Swipe" in Session 1. Found folders: ['Write', 'Swipe']
+• Missing "Sit and Write" in Session 1. Found folders: ['Write', 'Swipe']
+• Missing "Walk and Swipe" in Session 1. Found folders: ['Write', 'Swipe']
+• Missing "Walk and Write" in Session 1. Found folders: ['Write', 'Swipe']
+• Missing "z_Motion" in Session 1. Found folders: ['Write', 'Swipe']
+• Missing "Sit and Swipe" in Session 2. Found folders: ['Write', 'Swipe']
+• Missing "Sit and Write" in Session 2. Found folders: ['Write', 'Swipe']
+• Missing "Walk and Swipe" in Session 2. Found folders: ['Write', 'Swipe']
+• Missing "Walk and Write" in Session 2. Found folders: ['Write', 'Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Write', 'Swipe']
+
+User ID: 1156, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Swipe" under Session 1, found 0: []
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Swipe" under Session 2, found 5: ['2021-6-18-8-6-1156', '2021-6-18-7-49-1156', '2021-6-18-7-46-1156', '2021-6-18-7-47-1156', '2021-6-18-8-4-1156']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-18-2021-8-13-ID_1156" under "Walk and Write" in Session 2. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 059, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 1339, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 265, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 034, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Sit and Write" in Session 2. Found folders: ['.DS_Store', 'Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and swipe']
+• Missing "Walk and Write" in Session 2. Found folders: ['.DS_Store', 'Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and swipe', 'Sit and swipe']
+
+User ID: 1362, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Swipe" under Session 1, found 5: ['2022-2-5-2-8-1362', '2022-2-5-2-2-1362', '2022-2-5-2-3-1362', '2022-2-5-2-0-1362', '2022-2-5-2-10-1362']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1396, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1354, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 208, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 5: ['6-26-2019-15-44-ID_0208', '6-26-2019-15-42-ID_0208', '6-26-2019-15-52-ID_0208', '6-26-2019-15-41-ID_0208', '6-26-2019-15-50-ID_0208']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 067, Overall Status: Fail
+Issues:
+• Missing "Sit and Write" in Session 1. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Missing "Walk and Write" in Session 1. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 11 Day 131 walk and swipe.csv', 'Cell Young 11 Day 122 walk and swipe.csv', 'Cell Young 11 Day 124 walk and swipe.csv', 'Cell Young 11 Day 129 walk and swipe.csv', 'Cell Young 11 Day 125 walk and swipe.csv', 'Cell Young 11 Day 123 walk and swipe.csv', 'Cell Young 11 Day 130 walk and swipe.csv']
+• Missing "Sit and Write" in Session 2. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Missing "Walk and Write" in Session 2. Found folders: ['Walk and swipe', 'z_Motion', 'Sit and type', 'Walk and type', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and swipe']
+
+User ID: 299, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "xtratrial" under "Sit and Swipe" in Session 1. Found files: ['2020-11-20-12-7-0299']
+• Missing "Accelerometer.csv" in "xtratrial" under "Sit and Swipe" in Session 1. Found files: ['2020-11-20-12-7-0299']
+• Missing "Gyroscope.csv" in "xtratrial" under "Sit and Swipe" in Session 1. Found files: ['2020-11-20-12-7-0299']
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• In "Walk and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 31 Day 128 walk and swipe.csv', 'Cell Young 31 Day 126 walk and swipe.csv', 'Cell Young 31 Day 120 walk and swipe.csv', 'Cell Young 31 Day 122 walk and swipe.csv', 'Cell Young 31 Day 121 walk and swipe.csv', 'Cell Young 31 Day 127 walk and swipe.csv', 'Cell Young 31 Day 119 walk and swipe.csv']
+• In "Sit and Swipe" under "z_Motion" in Session 1, expected 6 files, found 7: ['Cell Young 31 Day 133 sit and swipe.csv', 'Cell Young 31 Day 131 sit and swipe.csv', 'Cell Young 31 Day 129 sit and swipe.csv', 'Cell Young 31 Day 130 sit and swipe.csv', 'Cell Young 31 Day 125 sit and swipe.csv', 'Cell Young 31 Day 124 sit and swipe.csv', 'Cell Young 31 Day 123 sit and swipe.csv']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 1412, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 1040, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-20-2019-18-45-ID:1040" under "Walk and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv']
+• Missing "Gyroscope.csv" in "6-20-2019-18-45-ID:1040" under "Walk and Write" in Session 1. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv']
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-21-2019-11-51-ID:1040" under "Sit and Write" in Session 2. Found files: ['Face Tracking Data.csv', 'Accelerometer.csv', 'Gyroscope.csv']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "6-21-2019-11-37-ID:1040" under "Walk and Write" in Session 2. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 0505, Overall Status: Fail
+Issues:
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']
+
+User ID: 141, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and swipe', 'Sit and Swipe']
+
+User ID: 1446, Overall Status: Fail
+Issues:
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing Session 2 directory. Found folders: ['Session 1 new']
+
+User ID: 125, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk _ Swipe', 'Sit and Swipe']
+
+User ID: 1289, Overall Status: Fail
+Issues:
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "12-14-2021-9-33-ID_1289" under "Walk and Write" in Session 1. Found files: ['Accelerometer.csv', 'Gyroscope.csv']
+• Missing "z_Motion" in Session 1. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+• Missing "z_Motion" in Session 2. Found folders: ['Walk and Write', 'Walk and Swipe', 'Sit and Write', 'Sit and Swipe']
+
+User ID: 182, Overall Status: Fail
+Issues:
+• Expected 6 subfolders in "Sit and Write" under Session 1, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 1, found 1: ['3-9-2020-10-14-ID_0182']
+• Missing "Swipe-Data.csv" or "Keystrokes.csv" in "3-9-2020-10-14-ID_0182" under "Walk and Write" in Session 1. Found files: ['Accelerometer.csv']
+• Missing "Gyroscope.csv" in "3-9-2020-10-14-ID_0182" under "Walk and Write" in Session 1. Found files: ['Accelerometer.csv']
+• Expected 4 subfolders in "z_Motion" under Session 1, found 2: ['Walk and Swipe', 'Sit and Swipe']
+• Expected 6 subfolders in "Sit and Write" under Session 2, found 0: []
+• Expected 6 subfolders in "Walk and Write" under Session 2, found 0: []
+• Expected 4 subfolders in "z_Motion" under Session 2, found 2: ['Walk and Swipe', 'Sit and Swipe']

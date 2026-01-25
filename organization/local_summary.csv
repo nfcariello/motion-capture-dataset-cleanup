@@ -1,0 +1,330 @@
+User ID,session_1 Found,session_2 Found,session_1 Subfolders Correct,session_2 Subfolders Correct,session_1 Files Correct,session_2 Files Correct,Overall Status,Issues Found,Recommended Actions
+0141,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""02-19-2020_09-24"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-19-2020_09-19"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-19-2020_09-26"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-19-2020_09-16"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-19-2020_09-27"" under ""sit_and_swipe"" in session_1. ",No actions needed.
+0182,True,True,True,True,True,True,Pass,No issues found.,No actions needed.
+0125,True,True,True,True,True,True,Pass,No issues found.,No actions needed.
+0059,True,True,True,True,True,True,Pass,No issues found.,No actions needed.
+0067,True,True,True,False,True,True,Fail,"• Expected at least 7 subfolders in ""walk_and_type"" under session_2, found 6: ['02-06-2020_08-57', '02-06-2020_08-56', '02-06-2020_09-05', '02-06-2020_09-04', '02-06-2020_08-54', '02-06-2020_09-07']","• Add the missing subfolders to ""walk_and_type"" in session_2."
+0034,True,True,True,True,True,True,Pass,No issues found.,No actions needed.
+0208,True,True,False,False,True,True,Fail,"• Expected at least 8 subfolders in ""sit_and_type"" under session_1, found 6: ['06-25-2019_18-51', '06-25-2019_18-59', '06-25-2019_18-57', '06-25-2019_18-50', '06-25-2019_18-48', '06-25-2019_19-00']
+• Expected at least 9 subfolders in ""walk_and_type"" under session_1, found 5: ['06-25-2019_19-03', '06-25-2019_19-05', '06-25-2019_18-55', '06-25-2019_18-52', '06-25-2019_18-54']
+• Expected at least 5 subfolders in ""walk_and_type"" under session_2, found 4: ['06-26-2019_15-50', '06-26-2019_15-44', '06-26-2019_15-52', '06-26-2019_15-41']","• Add the missing subfolders to ""sit_and_type"" in session_1.
+• Add the missing subfolders to ""walk_and_type"" in session_1.
+• Add the missing subfolders to ""walk_and_type"" in session_2."
+0224,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-33"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-35"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-26"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-36"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-25"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-23"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-28"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-18"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-20"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-29"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-31"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_09-22"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0042,True,True,False,True,True,True,Fail,"• Expected at least 12 subfolders in ""walk_and_type"" under session_1, found 0: []","• Add the missing subfolders to ""walk_and_type"" in session_1."
+1164,True,True,False,False,True,True,Fail,"• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-24"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-12"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-13"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-14"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-25"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-26"" under ""sit_and_swipe"" in session_1. 
+• Expected at least 8 subfolders in ""sit_and_type"" under session_1, found 6: ['06-15-2021_10-49', '06-15-2021_10-47', '06-15-2021_10-48', '06-15-2021_10-56', '06-15-2021_10-58', '06-15-2021_10-57']
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_10-49"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_10-47"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_10-48"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-18"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-10"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_11-19"" under ""walk_and_swipe"" in session_1. 
+• Expected at least 11 subfolders in ""walk_and_type"" under session_1, found 7: ['06-15-2021_10-40', '06-15-2021_10-52', '06-15-2021_10-54', '06-15-2021_10-44', '06-15-2021_10-42', '06-15-2021_10-45', '06-15-2021_10-51']
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_10-44"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""06-15-2021_10-45"" under ""walk_and_type"" in session_1. 
+• Expected at least 10 subfolders in ""sit_and_type"" under session_2, found 7: ['06-18-2021_12-05', '06-18-2021_12-03', '06-18-2021_12-16', '06-18-2021_12-06', '06-18-2021_12-07', '06-18-2021_12-13', '06-18-2021_12-15']
+• Expected at least 9 subfolders in ""walk_and_type"" under session_2, found 6: ['06-18-2021_12-21', '06-18-2021_12-10', '06-18-2021_12-11', '06-18-2021_12-18', '06-18-2021_12-20', '06-18-2021_12-09']","• Add the missing subfolders to ""sit_and_type"" in session_1.
+• Add the missing subfolders to ""walk_and_type"" in session_1.
+• Add the missing subfolders to ""sit_and_type"" in session_2.
+• Add the missing subfolders to ""walk_and_type"" in session_2."
+0026,True,True,False,True,True,True,Fail,"• Expected at least 7 subfolders in ""walk_and_type"" under session_1, found 6: ['01-15-2020_09-56', '01-15-2020_10-09', '01-15-2020_10-07', '01-15-2020_09-55', '01-15-2020_09-53', '01-15-2020_10-02']","• Add the missing subfolders to ""walk_and_type"" in session_1."
+0075,True,True,True,False,True,True,Fail,"• Expected at least 6 subfolders in ""sit_and_type"" under session_2, found 4: ['02-06-2020_09-56', '02-06-2020_09-46', '02-06-2020_09-48', '02-06-2020_09-55']
+• Expected at least 6 subfolders in ""walk_and_type"" under session_2, found 5: ['02-06-2020_09-42', '02-06-2020_09-45', '02-06-2020_09-51', '02-06-2020_09-41', '02-06-2020_09-52']","• Add the missing subfolders to ""sit_and_type"" in session_2.
+• Add the missing subfolders to ""walk_and_type"" in session_2."
+0240,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-29"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-11"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-20"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-23"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-24"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-13"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-09"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-18"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-17"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-03"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-05"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-15"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_14-07"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+1420,True,True,False,False,True,True,Fail,"• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-20"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-21"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-28"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-22"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-31"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-30"" under ""sit_and_swipe"" in session_1. 
+• Expected at least 8 subfolders in ""sit_and_type"" under session_1, found 6: ['04-07-2022_17-10', '04-07-2022_16-58', '04-07-2022_16-59', '04-07-2022_17-09', '04-07-2022_17-07', '04-07-2022_17-01']
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-10"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_16-58"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_16-59"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-09"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-07"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-01"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-18"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-27"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-17"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-15"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-24"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-25"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-14"" under ""walk_and_swipe"" in session_1. 
+• Expected at least 10 subfolders in ""walk_and_type"" under session_1, found 8: ['04-07-2022_17-03', '04-07-2022_17-02', '04-07-2022_17-05', '04-07-2022_16-57', '04-07-2022_17-06', '04-07-2022_16-55', '04-07-2022_16-53', '04-07-2022_16-54']
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-03"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-02"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-05"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_16-57"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_17-06"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_16-55"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_16-53"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""04-07-2022_16-54"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-18"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-27"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-20"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-16"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-28"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-17"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-26"" under ""sit_and_swipe"" in session_2. 
+• Expected at least 12 subfolders in ""sit_and_type"" under session_2, found 9: ['03-23-2022_20-09', '03-23-2022_20-01', '03-23-2022_19-57', '03-23-2022_20-11', '03-23-2022_20-03', '03-23-2022_20-02', '03-23-2022_19-55', '03-23-2022_19-52', '03-23-2022_19-54']
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-09"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-01"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_19-57"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-11"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-03"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-02"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_19-55"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_19-52"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_19-54"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-23"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-24"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-31"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-29"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-21"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-32"" under ""walk_and_swipe"" in session_2. 
+• Expected at least 8 subfolders in ""walk_and_type"" under session_2, found 5: ['03-23-2022_20-08', '03-23-2022_20-06', '03-23-2022_19-58', '03-23-2022_19-59', '03-23-2022_20-05']
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-08"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-06"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_19-58"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_19-59"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""03-23-2022_20-05"" under ""walk_and_type"" in session_2. ","• Add the missing subfolders to ""sit_and_type"" in session_1.
+• Add the missing subfolders to ""walk_and_type"" in session_1.
+• Add the missing subfolders to ""sit_and_type"" in session_2.
+• Add the missing subfolders to ""walk_and_type"" in session_2."
+0190,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-29"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-31"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-30"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-48"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-46"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-47"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-50"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-33"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-34"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-51"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-44"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_09-52"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0323,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-53"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-54"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-52"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-41"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-46"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-43"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-44"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-55"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-48"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-49"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-59"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-57"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""12-04-2020_15-50"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0315,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-17"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-26"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-20"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-18"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-27"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-29"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-25"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-23"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-30"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-31"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-21"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-23-2020_12-33"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0174,True,True,True,False,True,True,Fail,"• WARN - Missing ""face_tracking_data.csv"" in ""03-09-2020_08-49"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-56"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-51"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-50"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-57"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-59"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-49"" under ""sit_and_swipe"" in session_2. 
+• Expected at least 8 subfolders in ""sit_and_type"" under session_2, found 6: ['02-25-2021_17-29', '02-25-2021_17-40', '02-25-2021_17-30', '02-25-2021_17-37', '02-25-2021_17-31', '02-25-2021_17-38']
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-29"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-40"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-30"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-37"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-31"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-38"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-43"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-45"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-47"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-46"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-52"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-55"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-54"" under ""walk_and_swipe"" in session_2. 
+• Expected at least 9 subfolders in ""walk_and_type"" under session_2, found 7: ['02-25-2021_17-26', '02-25-2021_17-27', '02-25-2021_17-34', '02-25-2021_17-33', '02-25-2021_17-35', '02-25-2021_17-25', '02-25-2021_17-24']
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-26"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-27"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-34"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-33"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-35"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-25"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-25-2021_17-24"" under ""walk_and_type"" in session_2. ","• Add the missing subfolders to ""sit_and_type"" in session_2.
+• Add the missing subfolders to ""walk_and_type"" in session_2."
+0117,True,True,True,True,True,True,Pass,No issues found.,No actions needed.
+0232,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-24"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-15"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-12"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-14"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-22"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-21"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-08"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-18"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-11"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-17"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-10"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-10-2020_11-19"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0257,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-08"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-09"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-00"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_15-57"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_15-59"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-12"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-11"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_15-51"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_15-56"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-02"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-04"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_16-03"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_15-53"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-13-2020_15-54"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0091,True,True,True,True,True,True,Pass,No issues found.,No actions needed.
+0273,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-28"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-19"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-21"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-20"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-27"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-31"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-17"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-16"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-25"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-24"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-23"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-16-2020_11-15"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0083,True,True,True,False,True,True,Fail,"• Expected at least 6 subfolders in ""sit_and_type"" under session_2, found 5: ['02-10-2020_09-56', '02-10-2020_09-59', '02-10-2020_09-57', '02-10-2020_09-50', '02-10-2020_09-47']","• Add the missing subfolders to ""sit_and_type"" in session_2."
+0216,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_11-06"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_10-57"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_10-58"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_11-05"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_11-03"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_10-54"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_10-53"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_11-01"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_10-59"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_10-51"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-09-2020_11-02"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+0281,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-58"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-59"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-49"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-48"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-46"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_09-01"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-51"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-57"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_09-03"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_09-02"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-52"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_08-54"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""11-17-2020_09-06"" under ""walk_and_swipe"" in session_1. ",No actions needed.
+tmp,False,False,False,False,False,False,Fail,"• Missing session_1 directory. Found folders: ['.DS_Store', '1420_accel_timestamps.csv', '1412_accel_timestamps.csv']
+• Missing session_2 directory. Found folders: ['.DS_Store', '1420_accel_timestamps.csv', '1412_accel_timestamps.csv']","• Check if the session was renamed or misplaced.
+• Check if the session was renamed or misplaced."
+1412,True,True,False,False,True,True,Fail,"• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-01"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-09"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-07"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-02"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-04"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-10"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-11"" under ""sit_and_swipe"" in session_1. 
+• Expected at least 10 subfolders in ""sit_and_type"" under session_1, found 8: ['02-21-2022_23-39', '02-21-2022_23-48', '02-21-2022_23-46', '02-21-2022_23-47', '02-21-2022_23-50', '02-21-2022_23-51', '02-21-2022_23-42', '02-21-2022_23-43']
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-39"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-48"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-46"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-47"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-50"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-51"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-42"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-43"" under ""sit_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-06"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-00"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-57"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-59"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_00-05"" under ""walk_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-56"" under ""walk_and_swipe"" in session_1. 
+• Expected at least 6 subfolders in ""walk_and_type"" under session_1, found 4: ['02-21-2022_23-36', '02-21-2022_23-38', '02-21-2022_23-35', '02-21-2022_23-45']
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-36"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-38"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-35"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-21-2022_23-45"" under ""walk_and_type"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-54"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-53"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-46"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-48"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-56"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-44"" under ""sit_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-45"" under ""sit_and_swipe"" in session_2. 
+• Expected at least 8 subfolders in ""sit_and_type"" under session_2, found 7: ['02-22-2022_22-16', '02-22-2022_22-05', '02-22-2022_22-14', '02-22-2022_22-15', '02-22-2022_22-08', '02-22-2022_22-06', '02-22-2022_22-07']
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-16"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-05"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-14"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-15"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-08"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-06"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-07"" under ""sit_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-52"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-49"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-51"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-58"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-59"" under ""walk_and_swipe"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_21-57"" under ""walk_and_swipe"" in session_2. 
+• Expected at least 8 subfolders in ""walk_and_type"" under session_2, found 5: ['02-22-2022_22-10', '02-22-2022_22-20', '02-22-2022_22-18', '02-22-2022_22-11', '02-22-2022_22-12']
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-10"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-20"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-18"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-11"" under ""walk_and_type"" in session_2. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-22-2022_22-12"" under ""walk_and_type"" in session_2. ","• Add the missing subfolders to ""sit_and_type"" in session_1.
+• Add the missing subfolders to ""walk_and_type"" in session_1.
+• Add the missing subfolders to ""sit_and_type"" in session_2.
+• Add the missing subfolders to ""walk_and_type"" in session_2."
+0166,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""03-04-2020_09-12"" under ""sit_and_swipe"" in session_1. ",No actions needed.
+0307,True,True,False,False,True,True,Fail,"• Expected at least 8 subfolders in ""sit_and_type"" under session_1, found 6: ['06-25-2019_17-05', '06-25-2019_17-17', '06-25-2019_17-06', '06-25-2019_17-08', '06-25-2019_17-14', '06-25-2019_17-15']
+• Expected at least 10 subfolders in ""walk_and_type"" under session_1, found 0: []
+• Expected at least 6 subfolders in ""walk_and_type"" under session_2, found 2: ['06-26-2019_14-05', '06-26-2019_14-07']","• Add the missing subfolders to ""sit_and_type"" in session_1.
+• Add the missing subfolders to ""walk_and_type"" in session_1.
+• Add the missing subfolders to ""walk_and_type"" in session_2."
+0158,True,True,True,True,True,True,Pass,"• WARN - Missing ""face_tracking_data.csv"" in ""02-28-2020_10-40"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-28-2020_10-37"" under ""sit_and_swipe"" in session_1. 
+• WARN - Missing ""face_tracking_data.csv"" in ""02-28-2020_10-30"" under ""sit_and_swipe"" in session_1. ",No actions needed.
+0133,True,True,True,True,True,True,Pass,No issues found.,No actions needed.

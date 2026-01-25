@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+
+# Output files (keep examples but ignore generated data)
+*.log
+
+# Large data files that shouldn't be committed
+# Note: Some CSV files in this repo are documentation/examples - review before committing

@@ -1,0 +1,823 @@
+User ID,session_1 Found,session_2 Found,session_1 Subfolders Correct,session_2 Subfolders Correct,session_1 Files Correct,session_2 Files Correct,Overall Status,Issues Found,Recommended Actions
+1149,True,True,False,False,True,True,Pass,"• WARN - In 'sit_and_swipe' under session_1, expected 0 subfolders, found 4: ['06-11-2021_06-09', '06-11-2021_06-18', '06-11-2021_06-19', '06-11-2021_06-10']
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-09' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-18' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-19' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-10' under 'sit_and_swipe' in session_1.
+• WARN - In 'sit_and_type' under session_1, expected 10 subfolders, found 2: ['06-11-2021_05-46', '06-11-2021_05-47']
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-46' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-47' under 'sit_and_type' in session_1.
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 6: ['06-11-2021_06-06', '06-11-2021_06-08', '06-11-2021_06-15', '06-11-2021_06-04', '06-11-2021_06-05', '06-11-2021_06-16']
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-06' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-08' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-15' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-04' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-05' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_06-16' under 'walk_and_swipe' in session_1.
+• WARN - In 'walk_and_type' under session_1, expected 10 subfolders, found 6: ['06-11-2021_05-43', '06-11-2021_05-50', '06-11-2021_05-51', '06-11-2021_05-48', '06-11-2021_05-40', '06-11-2021_05-53']
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-43' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-50' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-51' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-48' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-40' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_05-53' under 'walk_and_type' in session_1.
+• WARN - In 'sit_and_swipe' under session_2, expected 0 subfolders, found 6: ['06-18-2021_05-40', '06-18-2021_05-38', '06-18-2021_05-31', '06-18-2021_05-37', '06-18-2021_05-29', '06-18-2021_05-28']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-40' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-38' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-31' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-37' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-29' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-28' under 'sit_and_swipe' in session_2.
+• WARN - In 'sit_and_type' under session_2, expected 10 subfolders, found 6: ['06-18-2021_06-03', '06-18-2021_05-53', '06-18-2021_05-52', '06-18-2021_06-00', '06-18-2021_05-59', '06-18-2021_05-51']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_06-03' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-53' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-52' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_06-00' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-59' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-51' under 'sit_and_type' in session_2.
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 7: ['06-18-2021_05-23', '06-18-2021_05-25', '06-18-2021_05-22', '06-18-2021_05-26', '06-18-2021_05-35', '06-18-2021_05-32', '06-18-2021_05-33']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-23' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-25' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-22' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-26' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-35' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-32' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-33' under 'walk_and_swipe' in session_2.
+• WARN - In 'walk_and_type' under session_2, expected 9 subfolders, found 7: ['06-18-2021_05-48', '06-18-2021_05-49', '06-18-2021_05-47', '06-18-2021_05-55', '06-18-2021_05-45', '06-18-2021_05-57', '06-18-2021_05-56']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-48' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-49' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-47' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-55' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-45' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-57' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_05-56' under 'walk_and_type' in session_2.","• Adjust subfolder count in 'sit_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'sit_and_type' under session_1 to 10.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'walk_and_type' under session_1 to 10.
+• Adjust subfolder count in 'sit_and_swipe' under session_2 to 0.
+• Adjust subfolder count in 'sit_and_type' under session_2 to 10.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Adjust subfolder count in 'walk_and_type' under session_2 to 9."
+1321,True,True,False,False,False,False,Fail,"• WARN - In 'sit_and_swipe' under session_1, expected 0 subfolders, found 7: ['12-21-2021_02-25', '12-21-2021_02-22', '12-21-2021_02-24', '12-21-2021_02-27', '12-21-2021_02-34', '12-21-2021_02-35', '12-21-2021_02-32']
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-25' under 'sit_and_swipe' in session_1.
+• In '12-21-2021_02-25' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-22' under 'sit_and_swipe' in session_1.
+• In '12-21-2021_02-22' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-24' under 'sit_and_swipe' in session_1.
+• In '12-21-2021_02-24' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-27' under 'sit_and_swipe' in session_1.
+• In '12-21-2021_02-27' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-34' under 'sit_and_swipe' in session_1.
+• In '12-21-2021_02-34' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-35' under 'sit_and_swipe' in session_1.
+• In '12-21-2021_02-35' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-32' under 'sit_and_swipe' in session_1.
+• In '12-21-2021_02-32' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_01-56' under 'sit_and_type' in session_1.
+• In '12-21-2021_01-56' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_01-58' under 'sit_and_type' in session_1.
+• In '12-21-2021_01-58' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_01-59' under 'sit_and_type' in session_1.
+• In '12-21-2021_01-59' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_01-57' under 'sit_and_type' in session_1.
+• In '12-21-2021_01-57' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-08' under 'sit_and_type' in session_1.
+• In '12-21-2021_02-08' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-06' under 'sit_and_type' in session_1.
+• In '12-21-2021_02-06' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-00' under 'sit_and_type' in session_1.
+• In '12-21-2021_02-00' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-07' under 'sit_and_type' in session_1.
+• In '12-21-2021_02-07' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-09' under 'sit_and_type' in session_1.
+• In '12-21-2021_02-09' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-05' under 'sit_and_type' in session_1.
+• In '12-21-2021_02-05' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 6: ['12-21-2021_02-39', '12-21-2021_02-38', '12-21-2021_02-31', '12-21-2021_02-36', '12-21-2021_02-28', '12-21-2021_02-29']
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-39' under 'walk_and_swipe' in session_1.
+• In '12-21-2021_02-39' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-38' under 'walk_and_swipe' in session_1.
+• In '12-21-2021_02-38' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-31' under 'walk_and_swipe' in session_1.
+• In '12-21-2021_02-31' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-36' under 'walk_and_swipe' in session_1.
+• In '12-21-2021_02-36' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-28' under 'walk_and_swipe' in session_1.
+• In '12-21-2021_02-28' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-29' under 'walk_and_swipe' in session_1.
+• In '12-21-2021_02-29' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '12-21-2021_02-13' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-12' under 'walk_and_type' in session_1.
+• In '12-21-2021_02-12' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-01' under 'walk_and_type' in session_1.
+• In '12-21-2021_02-01' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-10' under 'walk_and_type' in session_1.
+• In '12-21-2021_02-10' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-11' under 'walk_and_type' in session_1.
+• In '12-21-2021_02-11' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-02' under 'walk_and_type' in session_1.
+• In '12-21-2021_02-02' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-04' under 'walk_and_type' in session_1.
+• In '12-21-2021_02-04' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-21-2021_02-03' under 'walk_and_type' in session_1.
+• In '12-21-2021_02-03' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'sit_and_swipe' under session_2, expected 0 subfolders, found 6: ['12-23-2021_19-36', '12-23-2021_19-37', '12-23-2021_19-27', '12-23-2021_19-28', '12-23-2021_19-26', '12-23-2021_19-34']
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-36' under 'sit_and_swipe' in session_2.
+• In '12-23-2021_19-36' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-37' under 'sit_and_swipe' in session_2.
+• In '12-23-2021_19-37' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-27' under 'sit_and_swipe' in session_2.
+• In '12-23-2021_19-27' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-28' under 'sit_and_swipe' in session_2.
+• In '12-23-2021_19-28' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-26' under 'sit_and_swipe' in session_2.
+• In '12-23-2021_19-26' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-34' under 'sit_and_swipe' in session_2.
+• In '12-23-2021_19-34' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_20-02' under 'sit_and_type' in session_2.
+• In '12-23-2021_20-02' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_20-03' under 'sit_and_type' in session_2.
+• In '12-23-2021_20-03' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-54' under 'sit_and_type' in session_2.
+• In '12-23-2021_19-54' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-53' under 'sit_and_type' in session_2.
+• In '12-23-2021_19-53' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-52' under 'sit_and_type' in session_2.
+• In '12-23-2021_19-52' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_20-01' under 'sit_and_type' in session_2.
+• In '12-23-2021_20-01' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_20-00' under 'sit_and_type' in session_2.
+• In '12-23-2021_20-00' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-59' under 'sit_and_type' in session_2.
+• In '12-23-2021_19-59' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-51' under 'sit_and_type' in session_2.
+• In '12-23-2021_19-51' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 7: ['12-23-2021_19-24', '12-23-2021_19-23', '12-23-2021_19-31', '12-23-2021_19-30', '12-23-2021_19-20', '12-23-2021_19-21', '12-23-2021_19-32']
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-24' under 'walk_and_swipe' in session_2.
+• In '12-23-2021_19-24' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-23' under 'walk_and_swipe' in session_2.
+• In '12-23-2021_19-23' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-31' under 'walk_and_swipe' in session_2.
+• In '12-23-2021_19-31' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-30' under 'walk_and_swipe' in session_2.
+• In '12-23-2021_19-30' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-20' under 'walk_and_swipe' in session_2.
+• In '12-23-2021_19-20' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-21' under 'walk_and_swipe' in session_2.
+• In '12-23-2021_19-21' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-32' under 'walk_and_swipe' in session_2.
+• In '12-23-2021_19-32' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '12-23-2021_19-46' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '12-23-2021_19-48' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '12-23-2021_19-49' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '12-23-2021_19-47' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-55' under 'walk_and_type' in session_2.
+• In '12-23-2021_19-55' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '12-23-2021_19-45' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-50' under 'walk_and_type' in session_2.
+• In '12-23-2021_19-50' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-57' under 'walk_and_type' in session_2.
+• In '12-23-2021_19-57' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-56' under 'walk_and_type' in session_2.
+• In '12-23-2021_19-56' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '12-23-2021_19-58' under 'walk_and_type' in session_2.
+• In '12-23-2021_19-58' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []","• Adjust subfolder count in 'sit_and_swipe' under session_1 to 0.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-25' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-22' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-24' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-27' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-34' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-35' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-32' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_01-56' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_01-58' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_01-59' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_01-57' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-08' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-06' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-00' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-07' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-09' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-05' under 'sit_and_type' in session_1.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-39' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-38' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-31' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-36' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-28' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-29' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-13' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-12' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-01' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-10' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-11' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-02' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-04' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '12-21-2021_02-03' under 'walk_and_type' in session_1.
+• Adjust subfolder count in 'sit_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-36' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-37' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-27' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-28' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-26' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-34' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_20-02' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_20-03' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-54' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-53' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-52' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_20-01' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_20-00' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-59' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-51' under 'sit_and_type' in session_2.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-24' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-23' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-31' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-30' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-20' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-21' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-32' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-46' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-48' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-49' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-47' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-55' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-45' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-50' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-57' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-56' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '12-23-2021_19-58' under 'walk_and_type' in session_2."
+1123,True,True,False,False,False,False,Fail,"• WARN - In 'sit_and_swipe' under session_1, expected 0 subfolders, found 7: ['06-08-2021_09-55', '06-08-2021_09-53', '06-08-2021_09-54', '06-08-2021_10-05', '06-08-2021_10-02', '06-08-2021_10-03', '06-08-2021_09-57']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-55' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-53' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-54' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_10-05' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_10-02' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_10-03' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-57' under 'sit_and_swipe' in session_1.
+• WARN - In 'sit_and_type' under session_1, expected 9 subfolders, found 8: ['06-08-2021_09-41', '06-08-2021_09-30', '06-08-2021_09-31', '06-08-2021_09-44', '06-08-2021_09-26', '06-08-2021_09-28', '06-08-2021_09-42', '06-08-2021_09-32']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-41' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-30' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-31' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-44' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-26' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-28' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-42' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-32' under 'sit_and_type' in session_1.
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 6: ['06-08-2021_09-58', '06-08-2021_09-59', '06-08-2021_10-01', '06-08-2021_10-06', '06-08-2021_10-09', '06-08-2021_10-07']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-58' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-59' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_10-01' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_10-06' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_10-09' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_10-07' under 'walk_and_swipe' in session_1.
+• WARN - In 'walk_and_type' under session_1, expected 8 subfolders, found 6: ['06-08-2021_09-47', '06-08-2021_09-48', '06-08-2021_09-46', '06-08-2021_09-36', '06-08-2021_09-33', '06-08-2021_09-35']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-47' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-48' under 'walk_and_type' in session_1.
+• Missing expected sensor file 'keystrokes_data.csv' in '06-08-2021_09-46' under 'walk_and_type' in session_1. Found sensor files: []
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-46' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-36' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-33' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_09-35' under 'walk_and_type' in session_1.
+• WARN - In 'sit_and_swipe' under session_2, expected 0 subfolders, found 7: ['06-15-2021_08-59', '06-15-2021_08-50', '06-15-2021_08-51', '06-15-2021_08-58', '06-15-2021_08-49', '06-15-2021_08-47', '06-15-2021_09-00']
+• In '06-15-2021_08-59' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_08-50' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_08-51' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_08-58' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_08-49' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_08-47' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-00' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'sit_and_type' under session_2, expected 9 subfolders, found 7: ['06-15-2021_09-10', '06-15-2021_09-21', '06-15-2021_09-19', '06-15-2021_09-20', '06-15-2021_09-11', '06-15-2021_09-14', '06-15-2021_09-12']
+• In '06-15-2021_09-10' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-21' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-19' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-20' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-11' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-14' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-12' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 6: ['06-15-2021_08-56', '06-15-2021_09-02', '06-15-2021_09-04', '06-15-2021_09-03', '06-15-2021_08-54', '06-15-2021_08-55']
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_08-56' under 'walk_and_swipe' in session_2.
+• In '06-15-2021_08-56' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-02' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-04' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-03' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_08-54' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_08-55' under 'walk_and_swipe' in session_2.
+• In '06-15-2021_08-55' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-17' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-16' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-25' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-23' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-24' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_09-15' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []","• Adjust subfolder count in 'sit_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'sit_and_type' under session_1 to 9.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'walk_and_type' under session_1 to 8.
+• Add the file 'keystrokes_data.csv' to '06-08-2021_09-46' under 'walk_and_type' in session_1.
+• Adjust subfolder count in 'sit_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-59' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-50' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-51' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-58' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-49' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-47' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-00' under 'sit_and_swipe' in session_2.
+• Adjust subfolder count in 'sit_and_type' under session_2 to 9.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-10' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-21' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-19' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-20' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-11' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-14' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-12' under 'sit_and_type' in session_2.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-56' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-02' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-04' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-03' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-54' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_08-55' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-17' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-16' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-25' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-23' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-24' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-15-2021_09-15' under 'walk_and_type' in session_2."
+1164,True,True,False,False,False,False,Fail,"• WARN - Missing main folder 'sit_and_swipe' in session_1. Found: ['sit_and_type', 'walk_and_type', 'walk_and_swipe']
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_10-49' under 'sit_and_type' in session_1.
+• In '06-15-2021_10-49' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_10-47' under 'sit_and_type' in session_1.
+• In '06-15-2021_10-47' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_10-46' under 'sit_and_type' in session_1.
+• In '06-15-2021_10-46' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_10-48' under 'sit_and_type' in session_1.
+• In '06-15-2021_10-48' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-55' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-56' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-58' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-57' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 7: ['06-15-2021_11-07', '06-15-2021_11-09', '06-15-2021_11-08', '06-15-2021_11-18', '06-15-2021_11-16', '06-15-2021_11-10', '06-15-2021_11-19']
+• In '06-15-2021_11-07' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_11-09' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_11-08' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_11-18' under 'walk_and_swipe' in session_1.
+• In '06-15-2021_11-18' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_11-16' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_11-10' under 'walk_and_swipe' in session_1.
+• In '06-15-2021_11-10' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_11-19' under 'walk_and_swipe' in session_1.
+• In '06-15-2021_11-19' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-40' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-41' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-52' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-54' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-53' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_10-44' under 'walk_and_type' in session_1.
+• In '06-15-2021_10-44' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-43' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-42' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_10-45' under 'walk_and_type' in session_1.
+• In '06-15-2021_10-45' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-51' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-15-2021_10-50' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'sit_and_swipe' under session_2, expected 0 subfolders, found 7: ['06-18-2021_11-41', '06-18-2021_11-52', '06-18-2021_11-53', '06-18-2021_11-43', '06-18-2021_11-45', '06-18-2021_11-42', '06-18-2021_11-51']
+• In '06-18-2021_11-41' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-52' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-53' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-43' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-45' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-42' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-51' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-05' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-04' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-03' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-16' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-06' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-07' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-14' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-13' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-12' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-15' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 6: ['06-18-2021_11-47', '06-18-2021_11-49', '06-18-2021_11-46', '06-18-2021_11-55', '06-18-2021_11-58', '06-18-2021_11-56']
+• In '06-18-2021_11-47' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-49' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-46' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-55' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-58' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_11-56' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-21' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-19' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-10' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-17' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-11' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-18' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-20' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-08' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '06-18-2021_12-09' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []","• Ensure the folder 'sit_and_swipe' is correctly named and placed in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-49' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-47' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-46' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-48' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-55' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-56' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-58' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-57' under 'sit_and_type' in session_1.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Ensure exactly one motion capture file is present in '06-15-2021_11-07' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_11-09' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_11-08' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_11-18' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_11-16' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_11-10' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_11-19' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-40' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-41' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-52' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-54' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-53' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-44' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-43' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-42' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-45' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-51' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '06-15-2021_10-50' under 'walk_and_type' in session_1.
+• Adjust subfolder count in 'sit_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-41' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-52' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-53' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-43' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-45' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-42' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-51' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-05' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-04' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-03' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-16' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-06' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-07' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-14' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-13' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-12' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-15' under 'sit_and_type' in session_2.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-47' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-49' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-46' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-55' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-58' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_11-56' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-21' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-19' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-10' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-17' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-11' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-18' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-20' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-08' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-18-2021_12-09' under 'walk_and_type' in session_2."
+1131,True,True,False,False,True,True,Pass,"• WARN - In 'sit_and_swipe' under session_1, expected 0 subfolders, found 6: ['06-08-2021_11-44', '06-08-2021_11-46', '06-08-2021_11-47', '06-08-2021_11-53', '06-08-2021_11-52', '06-08-2021_11-55']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-44' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-46' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-47' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-53' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-52' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-55' under 'sit_and_swipe' in session_1.
+• WARN - In 'sit_and_type' under session_1, expected 9 subfolders, found 6: ['06-08-2021_12-07', '06-08-2021_12-08', '06-08-2021_12-15', '06-08-2021_12-16', '06-08-2021_12-17', '06-08-2021_12-10']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-07' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-08' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-15' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-16' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-17' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-10' under 'sit_and_type' in session_1.
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 7: ['06-08-2021_11-43', '06-08-2021_11-51', '06-08-2021_11-48', '06-08-2021_11-41', '06-08-2021_11-40', '06-08-2021_11-49', '06-08-2021_11-38']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-43' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-51' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-48' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-41' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-40' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-49' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_11-38' under 'walk_and_swipe' in session_1.
+• WARN - In 'walk_and_type' under session_1, expected 7 subfolders, found 6: ['06-08-2021_12-12', '06-08-2021_12-13', '06-08-2021_12-03', '06-08-2021_12-04', '06-08-2021_12-05', '06-08-2021_12-11']
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-12' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-13' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-03' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-04' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-05' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '06-08-2021_12-11' under 'walk_and_type' in session_1.
+• WARN - Missing main folder 'sit_and_swipe' in session_2. Found: ['walk_and_swipe']
+• WARN - Missing main folder 'sit_and_type' in session_2. Found: ['walk_and_swipe']
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 1: ['06-15-2021_11-20']
+• WARN - Missing 'face_tracking_data.csv' in '06-15-2021_11-20' under 'walk_and_swipe' in session_2.
+• WARN - Missing main folder 'walk_and_type' in session_2. Found: ['walk_and_swipe']","• Adjust subfolder count in 'sit_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'sit_and_type' under session_1 to 9.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'walk_and_type' under session_1 to 7.
+• Ensure the folder 'sit_and_swipe' is correctly named and placed in session_2.
+• Ensure the folder 'sit_and_type' is correctly named and placed in session_2.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Ensure the folder 'walk_and_type' is correctly named and placed in session_2."
+1222,True,True,False,False,False,False,Fail,"• WARN - Unexpected items in user directory: ['unknown']
+• WARN - In 'sit_and_swipe' under session_1, expected 0 subfolders, found 7: ['07-02-2021_06-50', '07-02-2021_06-39', '07-02-2021_06-37', '07-02-2021_06-38', '07-02-2021_06-40', '07-02-2021_06-49', '07-02-2021_06-48']
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-50' under 'sit_and_swipe' in session_1.
+• In '07-02-2021_06-50' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-39' under 'sit_and_swipe' in session_1.
+• In '07-02-2021_06-39' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-37' under 'sit_and_swipe' in session_1.
+• In '07-02-2021_06-37' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-38' under 'sit_and_swipe' in session_1.
+• In '07-02-2021_06-38' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-40' under 'sit_and_swipe' in session_1.
+• In '07-02-2021_06-40' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-49' under 'sit_and_swipe' in session_1.
+• In '07-02-2021_06-49' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '07-02-2021_06-48' under 'sit_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'sit_and_type' under session_1, expected 8 subfolders, found 10: ['07-02-2021_06-19', '07-02-2021_06-26', '07-02-2021_06-17', '07-02-2021_06-20', '07-02-2021_06-27', '07-02-2021_06-09', '07-02-2021_06-25', '07-02-2021_06-13', '07-02-2021_06-15', '07-02-2021_06-12']
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-19' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-19' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-26' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-26' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-17' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-17' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-20' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-20' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-27' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-27' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• Missing expected sensor file 'keystrokes_data.csv' in '07-02-2021_06-09' under 'sit_and_type' in session_1. Found sensor files: []
+• In '07-02-2021_06-09' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-25' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-25' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• Missing 'accelerometer.csv' in '07-02-2021_06-13' under 'sit_and_type' in session_1. Found files: ['keystrokes_data.csv']
+• Missing 'gyroscope.csv' in '07-02-2021_06-13' under 'sit_and_type' in session_1. Found files: ['keystrokes_data.csv']
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-13' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-13' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '07-02-2021_06-15' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-12' under 'sit_and_type' in session_1.
+• In '07-02-2021_06-12' under 'sit_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 8: ['07-02-2021_06-44', '07-02-2021_06-43', '07-02-2021_06-42', '07-02-2021_06-45', '07-02-2021_06-52', '07-02-2021_06-55', '07-02-2021_06-53', '07-02-2021_06-47']
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-44' under 'walk_and_swipe' in session_1.
+• In '07-02-2021_06-44' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• In '07-02-2021_06-43' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-42' under 'walk_and_swipe' in session_1.
+• In '07-02-2021_06-42' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-45' under 'walk_and_swipe' in session_1.
+• In '07-02-2021_06-45' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-52' under 'walk_and_swipe' in session_1.
+• In '07-02-2021_06-52' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-55' under 'walk_and_swipe' in session_1.
+• In '07-02-2021_06-55' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-53' under 'walk_and_swipe' in session_1.
+• In '07-02-2021_06-53' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-47' under 'walk_and_swipe' in session_1.
+• In '07-02-2021_06-47' under 'walk_and_swipe' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-33' under 'walk_and_type' in session_1.
+• In '07-02-2021_06-33' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-29' under 'walk_and_type' in session_1.
+• In '07-02-2021_06-29' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-30' under 'walk_and_type' in session_1.
+• In '07-02-2021_06-30' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-31' under 'walk_and_type' in session_1.
+• In '07-02-2021_06-31' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-22' under 'walk_and_type' in session_1.
+• In '07-02-2021_06-22' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '07-02-2021_06-23' under 'walk_and_type' in session_1.
+• In '07-02-2021_06-23' under 'walk_and_type' in session_1, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'sit_and_swipe' under session_2, expected 0 subfolders, found 6: ['06-25-2021_08-28', '06-25-2021_08-29', '06-25-2021_08-37', '06-25-2021_08-31', '06-25-2021_08-36', '06-25-2021_08-38']
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-28' under 'sit_and_swipe' in session_2.
+• In '06-25-2021_08-28' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-29' under 'sit_and_swipe' in session_2.
+• In '06-25-2021_08-29' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-37' under 'sit_and_swipe' in session_2.
+• In '06-25-2021_08-37' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-31' under 'sit_and_swipe' in session_2.
+• In '06-25-2021_08-31' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-36' under 'sit_and_swipe' in session_2.
+• In '06-25-2021_08-36' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-38' under 'sit_and_swipe' in session_2.
+• In '06-25-2021_08-38' under 'sit_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-05' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-05' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-04' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-04' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-03' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-03' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-19' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-19' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-17' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-17' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-16' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-16' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-06' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-06' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-00' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-00' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-15' under 'sit_and_type' in session_2.
+• In '06-25-2021_08-15' under 'sit_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 7: ['06-25-2021_08-33', '06-25-2021_08-34', '06-25-2021_08-32', '06-25-2021_08-26', '06-25-2021_08-27', '06-25-2021_08-23', '06-25-2021_08-24']
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-33' under 'walk_and_swipe' in session_2.
+• In '06-25-2021_08-33' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-34' under 'walk_and_swipe' in session_2.
+• In '06-25-2021_08-34' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-32' under 'walk_and_swipe' in session_2.
+• In '06-25-2021_08-32' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-26' under 'walk_and_swipe' in session_2.
+• In '06-25-2021_08-26' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-27' under 'walk_and_swipe' in session_2.
+• In '06-25-2021_08-27' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-23' under 'walk_and_swipe' in session_2.
+• In '06-25-2021_08-23' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-24' under 'walk_and_swipe' in session_2.
+• In '06-25-2021_08-24' under 'walk_and_swipe' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - In 'walk_and_type' under session_2, expected 6 subfolders, found 7: ['06-25-2021_07-56', '06-25-2021_07-58', '06-25-2021_07-57', '06-25-2021_08-14', '06-25-2021_08-13', '06-25-2021_08-12', '06-25-2021_07-54']
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_07-56' under 'walk_and_type' in session_2.
+• In '06-25-2021_07-56' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_07-58' under 'walk_and_type' in session_2.
+• In '06-25-2021_07-58' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_07-57' under 'walk_and_type' in session_2.
+• In '06-25-2021_07-57' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-14' under 'walk_and_type' in session_2.
+• In '06-25-2021_08-14' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• Missing expected sensor file 'keystrokes_data.csv' in '06-25-2021_08-13' under 'walk_and_type' in session_2. Found sensor files: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-13' under 'walk_and_type' in session_2.
+• In '06-25-2021_08-13' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_08-12' under 'walk_and_type' in session_2.
+• In '06-25-2021_08-12' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-25-2021_07-54' under 'walk_and_type' in session_2.
+• In '06-25-2021_07-54' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []","• Consider removing or relocating unexpected items: ['unknown']
+• Adjust subfolder count in 'sit_and_swipe' under session_1 to 0.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-50' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-39' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-37' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-38' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-40' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-49' under 'sit_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-48' under 'sit_and_swipe' in session_1.
+• Adjust subfolder count in 'sit_and_type' under session_1 to 8.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-19' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-26' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-17' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-20' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-27' under 'sit_and_type' in session_1.
+• Add the file 'keystrokes_data.csv' to '07-02-2021_06-09' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-09' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-25' under 'sit_and_type' in session_1.
+• Add 'accelerometer.csv' to '07-02-2021_06-13' under 'sit_and_type' in session_1.
+• Add 'gyroscope.csv' to '07-02-2021_06-13' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-13' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-15' under 'sit_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-12' under 'sit_and_type' in session_1.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-44' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-43' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-42' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-45' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-52' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-55' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-53' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-47' under 'walk_and_swipe' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-33' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-29' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-30' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-31' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-22' under 'walk_and_type' in session_1.
+• Ensure exactly one motion capture file is present in '07-02-2021_06-23' under 'walk_and_type' in session_1.
+• Adjust subfolder count in 'sit_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-28' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-29' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-37' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-31' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-36' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-38' under 'sit_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-05' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-04' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-03' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-19' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-17' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-16' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-06' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-00' under 'sit_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-15' under 'sit_and_type' in session_2.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-33' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-34' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-32' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-26' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-27' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-23' under 'walk_and_swipe' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-24' under 'walk_and_swipe' in session_2.
+• Adjust subfolder count in 'walk_and_type' under session_2 to 6.
+• Ensure exactly one motion capture file is present in '06-25-2021_07-56' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_07-58' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_07-57' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-14' under 'walk_and_type' in session_2.
+• Add the file 'keystrokes_data.csv' to '06-25-2021_08-13' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-13' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_08-12' under 'walk_and_type' in session_2.
+• Ensure exactly one motion capture file is present in '06-25-2021_07-54' under 'walk_and_type' in session_2."
+1099,True,True,False,False,True,False,Fail,"• WARN - In 'sit_and_swipe' under session_1, expected 0 subfolders, found 6: ['05-21-2021_07-41', '05-21-2021_07-30', '05-21-2021_07-39', '05-21-2021_07-31', '05-21-2021_07-42', '05-21-2021_07-29']
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-41' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-30' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-39' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-31' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-42' under 'sit_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-29' under 'sit_and_swipe' in session_1.
+• WARN - In 'sit_and_type' under session_1, expected 8 subfolders, found 7: ['05-21-2021_07-12', '05-21-2021_06-55', '05-21-2021_07-01', '05-21-2021_07-09', '05-21-2021_07-11', '05-21-2021_06-57', '05-21-2021_07-02']
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-12' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_06-55' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-01' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-09' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-11' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_06-57' under 'sit_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-02' under 'sit_and_type' in session_1.
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 6: ['05-21-2021_07-47', '05-21-2021_07-36', '05-21-2021_07-44', '05-21-2021_07-45', '05-21-2021_07-34', '05-21-2021_07-35']
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-47' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-36' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-44' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-45' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-34' under 'walk_and_swipe' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-35' under 'walk_and_swipe' in session_1.
+• WARN - In 'walk_and_type' under session_1, expected 10 subfolders, found 6: ['05-21-2021_07-14', '05-21-2021_07-06', '05-21-2021_07-07', '05-21-2021_07-17', '05-21-2021_07-16', '05-21-2021_07-04']
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-14' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-06' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-07' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-17' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-16' under 'walk_and_type' in session_1.
+• WARN - Missing 'face_tracking_data.csv' in '05-21-2021_07-04' under 'walk_and_type' in session_1.
+• WARN - In 'sit_and_swipe' under session_2, expected 0 subfolders, found 6: ['06-04-2021_06-50', '06-04-2021_06-51', '06-04-2021_06-53', '06-04-2021_06-38', '06-04-2021_06-41', '06-04-2021_06-40']
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-50' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-51' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-53' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-38' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-41' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-40' under 'sit_and_swipe' in session_2.
+• WARN - In 'sit_and_type' under session_2, expected 13 subfolders, found 6: ['06-04-2021_06-27', '06-04-2021_06-11', '06-04-2021_06-00', '06-04-2021_06-08', '06-04-2021_06-01', '06-04-2021_05-58']
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-27' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-11' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-00' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-08' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-01' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_05-58' under 'sit_and_type' in session_2.
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 7: ['06-04-2021_06-35', '06-04-2021_06-32', '06-04-2021_06-34', '06-04-2021_06-44', '06-04-2021_06-36', '06-04-2021_06-46', '06-04-2021_06-47']
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-35' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-32' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-34' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-44' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-36' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-46' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-47' under 'walk_and_swipe' in session_2.
+• WARN - In 'walk_and_type' under session_2, expected 8 subfolders, found 7: ['06-04-2021_06-04', '06-04-2021_06-03', '06-04-2021_05-48', '06-04-2021_05-55', '06-04-2021_05-52', '06-04-2021_06-06', '06-04-2021_05-57']
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-04' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-03' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_05-48' under 'walk_and_type' in session_2.
+• In '06-04-2021_05-48' under 'walk_and_type' in session_2, expected exactly 1 motion capture file (starting with 'motion_capture_data__'), found 0: []
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_05-55' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_05-52' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_06-06' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-04-2021_05-57' under 'walk_and_type' in session_2.","• Adjust subfolder count in 'sit_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'sit_and_type' under session_1 to 8.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Adjust subfolder count in 'walk_and_type' under session_1 to 10.
+• Adjust subfolder count in 'sit_and_swipe' under session_2 to 0.
+• Adjust subfolder count in 'sit_and_type' under session_2 to 13.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Adjust subfolder count in 'walk_and_type' under session_2 to 8.
+• Ensure exactly one motion capture file is present in '06-04-2021_05-48' under 'walk_and_type' in session_2."
+1156,True,True,False,False,True,True,Pass,"• WARN - Missing main folder 'sit_and_swipe' in session_1. Found: ['sit_and_type', 'walk_and_swipe']
+• WARN - In 'sit_and_type' under session_1, expected 6 subfolders, found 1: ['06-11-2021_08-42']
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_08-42' under 'sit_and_type' in session_1.
+• WARN - In 'walk_and_swipe' under session_1, expected 0 subfolders, found 1: ['06-11-2021_07-59']
+• WARN - Missing 'face_tracking_data.csv' in '06-11-2021_07-59' under 'walk_and_swipe' in session_1.
+• WARN - Missing main folder 'walk_and_type' in session_1. Found: ['sit_and_type', 'walk_and_swipe']
+• WARN - In 'sit_and_swipe' under session_2, expected 0 subfolders, found 7: ['06-18-2021_08-02', '06-18-2021_08-03', '06-18-2021_08-04', '06-18-2021_07-49', '06-18-2021_08-06', '06-18-2021_07-47', '06-18-2021_07-46']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-02' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-03' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-04' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-49' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-06' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-47' under 'sit_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-46' under 'sit_and_swipe' in session_2.
+• WARN - In 'sit_and_type' under session_2, expected 7 subfolders, found 6: ['06-18-2021_08-29', '06-18-2021_08-40', '06-18-2021_08-39', '06-18-2021_08-30', '06-18-2021_08-37', '06-18-2021_08-31']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-40' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-39' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-30' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-37' under 'sit_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-31' under 'sit_and_type' in session_2.
+• WARN - In 'walk_and_swipe' under session_2, expected 0 subfolders, found 7: ['06-18-2021_07-50', '06-18-2021_07-43', '06-18-2021_07-45', '06-18-2021_07-42', '06-18-2021_07-55', '06-18-2021_07-52', '06-18-2021_07-40']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-50' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-43' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-45' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-42' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-55' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-52' under 'walk_and_swipe' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_07-40' under 'walk_and_swipe' in session_2.
+• WARN - In 'walk_and_type' under session_2, expected 6 subfolders, found 7: ['06-18-2021_08-26', '06-18-2021_08-16', '06-18-2021_08-27', '06-18-2021_08-34', '06-18-2021_08-33', '06-18-2021_08-15', '06-18-2021_08-36']
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-16' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-34' under 'walk_and_type' in session_2.
+• WARN - Missing 'face_tracking_data.csv' in '06-18-2021_08-36' under 'walk_and_type' in session_2.","• Ensure the folder 'sit_and_swipe' is correctly named and placed in session_1.
+• Adjust subfolder count in 'sit_and_type' under session_1 to 6.
+• Adjust subfolder count in 'walk_and_swipe' under session_1 to 0.
+• Ensure the folder 'walk_and_type' is correctly named and placed in session_1.
+• Adjust subfolder count in 'sit_and_swipe' under session_2 to 0.
+• Adjust subfolder count in 'sit_and_type' under session_2 to 7.
+• Adjust subfolder count in 'walk_and_swipe' under session_2 to 0.
+• Adjust subfolder count in 'walk_and_type' under session_2 to 6."

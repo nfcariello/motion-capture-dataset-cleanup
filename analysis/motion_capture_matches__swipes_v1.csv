@@ -1,0 +1,1324 @@
+User ID,MoCap User,Session,Trial Type,Phone Timestamp,MoCap Timestamp,MoCap File,Notes,Phone Session Duration (s)
+026,Young 08,session 1,sit and swipe,2020-01-15 09:21:37-05:00,2020-01-15 09:22:39-05:00,Cell Young 08 Day 105 sit and swipe,Matched with time difference of 62.0 seconds,60.0
+026,Young 08,session 1,sit and swipe,2020-01-15 09:23:31-05:00,2020-01-15 09:24:31-05:00,Cell Young 08 Day 106 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+026,Young 08,session 1,sit and swipe,2020-01-15 09:25:09-05:00,2020-01-15 09:26:10-05:00,Cell Young 08 Day 107 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 1,sit and swipe,2020-01-15 09:34:09-05:00,2020-01-15 09:35:11-05:00,Cell Young 08 Day 111 sit and swipe,Matched with time difference of 62.0 seconds,60.0
+026,Young 08,session 1,sit and swipe,2020-01-15 09:37:28-05:00,2020-01-15 09:38:30-05:00,Cell Young 08 Day 112 sit and swipe,Matched with time difference of 62.0 seconds,60.0
+026,Young 08,session 1,sit and swipe,2020-01-15 09:39:06-05:00,2020-01-15 09:40:08-05:00,Cell Young 08 Day 113 sit and swipe,Matched with time difference of 62.0 seconds,60.0
+026,Young 08,session 1,walk and swipe,2020-01-15 09:29:14-05:00,2020-01-15 09:30:16-05:00,Cell Young 08 Day 108 walk and swipe,Matched with time difference of 62.0 seconds,60.0
+026,Young 08,session 1,walk and swipe,2020-01-15 09:30:48-05:00,2020-01-15 09:31:50-05:00,Cell Young 08 Day 109 walk and swipe,Matched with time difference of 62.0 seconds,60.0
+026,Young 08,session 1,walk and swipe,2020-01-15 09:32:19-05:00,2020-01-15 09:33:21-05:00,Cell Young 08 Day 110 walk and swipe,Matched with time difference of 62.0 seconds,60.0
+026,Young 08,session 1,walk and swipe,2020-01-15 09:41:20-05:00,2020-01-15 09:42:25-05:00,Cell Young 08 Day 114 walk and swipe,Matched with time difference of 65.0 seconds,60.0
+026,Young 08,session 1,walk and swipe,2020-01-15 09:42:48-05:00,2020-01-15 09:43:49-05:00,Cell Young 08 Day 115 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 1,walk and swipe,2020-01-15 09:44:08-05:00,2020-01-15 09:45:09-05:00,Cell Young 08 Day 116 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,sit and swipe,2020-01-24 09:15:08-05:00,2020-01-24 09:16:09-05:00,Copy of Cell Young 08 Day 211 sit and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,sit and swipe,2020-01-24 09:16:34-05:00,2020-01-24 09:17:35-05:00,Copy of Cell Young 08 Day 212 sit and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,sit and swipe,2020-01-24 09:17:57-05:00,2020-01-24 09:18:58-05:00,Copy of Cell Young 08 Day 213 sit and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,sit and swipe,2020-01-24 09:23:53-05:00,2020-01-24 09:24:54-05:00,Copy of Cell Young 08 Day 217 sit and swipeL ASIS marker in and out.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,sit and swipe,2020-01-24 09:25:19-05:00,2020-01-24 09:26:20-05:00,Copy of Cell Young 08 Day 218 sit and swipe good.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,sit and swipe,2020-01-24 09:27:18-05:00,2020-01-24 09:28:19-05:00,Copy of Cell Young 08 Day 219 sit and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,walk and swipe,2020-01-24 09:10:33-05:00,2020-01-24 09:11:34-05:00,Copy of Cell Young 08 Day 208 walk and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,walk and swipe,2020-01-24 09:12:03-05:00,2020-01-24 09:13:04-05:00,Copy of Cell Young 08 Day 209 walk and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,walk and swipe,2020-01-24 09:13:31-05:00,2020-01-24 09:14:32-05:00,Copy of Cell Young 08 Day 210 walk and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,walk and swipe,2020-01-24 09:19:32-05:00,2020-01-24 09:20:33-05:00,Copy of Cell Young 08 Day 214 walk and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,walk and swipe,2020-01-24 09:20:55-05:00,2020-01-24 09:21:56-05:00,Copy of Cell Young 08 Day 215 walk and swipe.csv,Matched with time difference of 61.0 seconds,60.0
+026,Young 08,session 2 new,walk and swipe,2020-01-24 09:22:19-05:00,2020-01-24 09:23:19-05:00,Copy of Cell Young 08 Day 216 walk and swipe.csv,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 1,sit and swipe,2020-01-15 11:18:20-05:00,2020-01-15 11:19:20-05:00,Cell Young 09 Day 120 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 1,sit and swipe,2020-01-15 11:19:42-05:00,2020-01-15 11:20:42-05:00,Cell Young 09 Day 121 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 1,sit and swipe,2020-01-15 11:20:59-05:00,2020-01-15 11:22:00-05:00,Cell Young 09 Day 122 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+034,Young 09,session 1,sit and swipe,2020-01-15 11:29:20-05:00,2020-01-15 11:30:20-05:00,Cell Young 09 Day 127 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 1,sit and swipe,2020-01-15 11:31:00-05:00,2020-01-15 11:31:59-05:00,Cell Young 09 Day 128 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+034,Young 09,session 1,sit and swipe,2020-01-15 11:32:21-05:00,2020-01-15 11:33:20-05:00,Cell Young 09 Day 129 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+034,Young 09,session 1,walk and swipe,2020-01-15 11:22:28-05:00,2020-01-15 11:23:28-05:00,Cell Young 09 Day 123 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 1,walk and swipe,2020-01-15 11:23:59-05:00,2020-01-15 11:24:58-05:00,Cell Young 09 Day 124 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+034,Young 09,session 1,walk and swipe,2020-01-15 11:26:36-05:00,2020-01-15 11:27:36-05:00,Cell Young 09 Day 125 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 1,walk and swipe,2020-01-15 11:33:51-05:00,,,No match within ±2 minutes,59.0
+034,Young 09,session 1,walk and swipe,2020-01-15 11:35:12-05:00,,,No match within ±2 minutes,60.0
+034,Young 09,session 1,walk and swipe,2020-01-15 11:36:29-05:00,,,No match within ±2 minutes,60.0
+034,Young 09,session 2,sit and swipe,2020-01-24 10:42:27-05:00,2020-01-24 10:43:26-05:00,Cell Young 09 Day 208 sit and swipe - Copy,Matched with time difference of 59.0 seconds,59.0
+034,Young 09,session 2,sit and swipe,2020-01-24 10:43:46-05:00,2020-01-24 10:44:46-05:00,Cell Young 09 Day 209 sit and swipe - Copy,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 2,sit and swipe,2020-01-24 10:45:07-05:00,2020-01-24 10:46:07-05:00,Cell Young 09 Day 210 sit and swipe - Copy,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 2,sit and swipe,2020-01-24 10:53:11-05:00,2020-01-24 10:54:11-05:00,Cell Young 09 Day 214 sit and swipe - Copy,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 2,sit and swipe,2020-01-24 10:54:30-05:00,2020-01-24 10:55:30-05:00,Cell Young 09 Day 215 sit and swipe - Copy,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 2,sit and swipe,2020-01-24 10:55:49-05:00,2020-01-24 10:56:48-05:00,Cell Young 09 Day 216 sit and swipe - Copy,Matched with time difference of 59.0 seconds,60.0
+034,Young 09,session 2,walk and swipe,2020-01-24 10:17:29-05:00,,,No match within ±2 minutes,60.0
+034,Young 09,session 2,walk and swipe,2020-01-24 10:18:49-05:00,2020-01-24 10:19:49-05:00,Cell Young 09 Day 205 walk and swipe- do not use - Copy,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 2,walk and swipe,2020-01-24 10:38:00-05:00,2020-01-24 10:39:00-05:00,Cell Young 09 Day 206 walk and swipe - Copy,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 2,walk and swipe,2020-01-24 10:39:24-05:00,2020-01-24 10:40:24-05:00,Cell Young 09 Day 207 walk and swipe - Copy,Matched with time difference of 60.0 seconds,60.0
+034,Young 09,session 2,walk and swipe,2020-01-24 10:46:37-05:00,2020-01-24 10:47:37-05:00,Cell Young 09 Day 211 walk and swipe - Copy,Matched with time difference of 60.0 seconds,59.0
+034,Young 09,session 2,walk and swipe,2020-01-24 10:48:45-05:00,2020-01-24 10:49:44-05:00,Cell Young 09 Day 212 walk and swipe - Copy,Matched with time difference of 59.0 seconds,60.0
+034,Young 09,session 2,walk and swipe,2020-01-24 10:51:27-05:00,2020-01-24 10:52:27-05:00,Cell Young 09 Day 213 walk and swipe - Copy,Matched with time difference of 60.0 seconds,60.0
+042,Young 10,session 1,sit and swipe,2020-01-23 09:21:20-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,sit and swipe,2020-01-23 09:22:43-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,sit and swipe,2020-01-23 09:24:19-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,sit and swipe,2020-01-23 09:32:51-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,sit and swipe,2020-01-23 09:34:22-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,sit and swipe,2020-01-23 09:35:50-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,walk and swipe,2020-01-23 09:16:25-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,walk and swipe,2020-01-23 09:18:00-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,walk and swipe,2020-01-23 09:19:31-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,walk and swipe,2020-01-23 09:25:52-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,walk and swipe,2020-01-23 09:27:15-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 1,walk and swipe,2020-01-23 09:28:33-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,sit and swipe,2020-01-30 08:41:45-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,sit and swipe,2020-01-30 08:43:03-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,sit and swipe,2020-01-30 08:44:23-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,sit and swipe,2020-01-30 08:50:08-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,sit and swipe,2020-01-30 08:51:22-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,sit and swipe,2020-01-30 08:52:48-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,walk and swipe,2020-01-30 08:45:39-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,walk and swipe,2020-01-30 08:47:32-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,walk and swipe,2020-01-30 08:48:47-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,walk and swipe,2020-01-30 08:54:04-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,walk and swipe,2020-01-30 08:55:27-05:00,,,No match within ±2 minutes,60.0
+042,Young 10,session 2,walk and swipe,2020-01-30 08:56:40-05:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 1 new,sit and swipe,2019-06-20 16:48:45-04:00,2019-06-20 16:50:13-04:00,Sit and Swipe01,Matched with time difference of 88.0 seconds,1.0
+0505,Young 02,session 1 new,sit and swipe,2019-06-20 16:49:38-04:00,2019-06-20 16:51:35-04:00,Sit and Swipe02,Matched with time difference of 117.0 seconds,33.0
+0505,Young 02,session 1 new,sit and swipe,2019-06-20 16:50:33-04:00,2019-06-20 16:48:49-04:00,Sit and Swipe,Matched with time difference of 104.0 seconds,60.0
+0505,Young 02,session 1 new,sit and swipe,2019-06-20 16:57:25-04:00,2019-06-20 16:58:26-04:00,Sit and Swipe03,Matched with time difference of 61.0 seconds,60.0
+0505,Young 02,session 1 new,sit and swipe,2019-06-20 16:58:50-04:00,2019-06-20 16:59:53-04:00,Sit and Swipe04,Matched with time difference of 63.0 seconds,60.0
+0505,Young 02,session 1 new,sit and swipe,2019-06-20 17:00:21-04:00,2019-06-20 17:01:23-04:00,Sit and Swipe05,Matched with time difference of 62.0 seconds,60.0
+0505,Young 02,session 1 new,walk and swipe,2019-06-20 16:53:19-04:00,2019-06-20 16:55:01-04:00,Walk and Swipe02,Matched with time difference of 102.0 seconds,0.0
+0505,Young 02,session 1 new,walk and swipe,2019-06-20 16:53:59-04:00,2019-06-20 16:53:21-04:00,Walk and Swipe03,Matched with time difference of 38.0 seconds,60.0
+0505,Young 02,session 1 new,walk and swipe,2019-06-20 16:55:44-04:00,2019-06-20 16:56:46-04:00,Walk and Swipe04,Matched with time difference of 62.0 seconds,60.0
+0505,Young 02,session 1 new,walk and swipe,2019-06-20 17:07:19-04:00,2019-06-20 17:08:21-04:00,Walk and Swipe05,Matched with time difference of 62.0 seconds,60.0
+0505,Young 02,session 1 new,walk and swipe,2019-06-20 17:09:53-04:00,2019-06-20 17:09:59-04:00,Walk and Swipe06,Matched with time difference of 6.0 seconds,1.0
+0505,Young 02,session 1 new,walk and swipe,2019-06-20 17:11:01-04:00,2019-06-20 17:12:05-04:00,Walk and Swipe07,Matched with time difference of 64.0 seconds,60.0
+0505,Young 02,session 2 new,sit and swipe,2019-06-21 09:17:34-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,sit and swipe,2019-06-21 09:19:02-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,sit and swipe,2019-06-21 09:20:38-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,sit and swipe,2019-06-21 09:27:23-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,sit and swipe,2019-06-21 09:28:52-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,sit and swipe,2019-06-21 09:31:17-04:00,2019-06-21 09:31:29-04:00,Sit and Swipe06,Matched with time difference of 12.0 seconds,6.0
+0505,Young 02,session 2 new,walk and swipe,2019-06-21 09:12:45-04:00,2019-06-21 09:13:47-04:00,Walk and Swipe01,Matched with time difference of 62.0 seconds,60.0
+0505,Young 02,session 2 new,walk and swipe,2019-06-21 09:14:15-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,walk and swipe,2019-06-21 09:15:42-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,walk and swipe,2019-06-21 09:22:36-04:00,,,No match within ±2 minutes,60.0
+0505,Young 02,session 2 new,walk and swipe,2019-06-21 09:24:23-04:00,,,No match within ±2 minutes,38.0
+0505,Young 02,session 2 new,walk and swipe,2019-06-21 09:26:04-04:00,,,No match within ±2 minutes,28.0
+059,Older 02,session 1,sit and swipe,2020-01-23 11:04:30-05:00,2020-01-23 11:05:30-05:00,Cell Older 02 Day 120 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,sit and swipe,2020-01-23 11:05:52-05:00,2020-01-23 11:06:52-05:00,Cell Older 02 Day 121 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,sit and swipe,2020-01-23 11:07:29-05:00,2020-01-23 11:08:29-05:00,Cell Older 02 Day 122 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,sit and swipe,2020-01-23 11:14:44-05:00,2020-01-23 11:15:44-05:00,Cell Older 02 Day 126 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,sit and swipe,2020-01-23 11:16:02-05:00,2020-01-23 11:17:02-05:00,Cell Older 02 Day 127 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,sit and swipe,2020-01-23 11:17:23-05:00,2020-01-23 11:18:22-05:00,Cell Older 02 Day 128 sita nd swipe,Matched with time difference of 59.0 seconds,60.0
+059,Older 02,session 1,walk and swipe,2020-01-23 11:08:57-05:00,2020-01-23 11:09:57-05:00,Cell Older 02 Day 123 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,walk and swipe,2020-01-23 11:10:17-05:00,2020-01-23 11:11:17-05:00,Cell Older 02 Day 124 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,walk and swipe,2020-01-23 11:13:02-05:00,2020-01-23 11:14:02-05:00,Cell Older 02 Day 125 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,walk and swipe,2020-01-23 11:21:48-05:00,2020-01-23 11:22:48-05:00,Cell Older 02 Day 130 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 1,walk and swipe,2020-01-23 11:23:09-05:00,2020-01-23 11:24:08-05:00,Cell Older 02 Day 131 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+059,Older 02,session 1,walk and swipe,2020-01-23 11:24:29-05:00,2020-01-23 11:25:29-05:00,Cell Older 02 Day 132 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,sit and swipe,2020-01-30 10:06:37-05:00,2020-01-30 10:07:36-05:00,Cell Older 02 Day 210 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+059,Older 02,session 2,sit and swipe,2020-01-30 10:09:05-05:00,2020-01-30 10:10:04-05:00,Cell Older 02 Day 211 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+059,Older 02,session 2,sit and swipe,2020-01-30 10:10:21-05:00,2020-01-30 10:11:21-05:00,Cell Older 02 Day 212 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,sit and swipe,2020-01-30 10:15:40-05:00,2020-01-30 10:16:40-05:00,Cell Older 02 Day 216 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,sit and swipe,2020-01-30 10:16:55-05:00,2020-01-30 10:17:54-05:00,Cell Older 02 Day 217 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+059,Older 02,session 2,sit and swipe,2020-01-30 10:18:11-05:00,2020-01-30 10:19:11-05:00,Cell Older 02 Day 218 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,walk and swipe,2020-01-30 10:02:35-05:00,2020-01-30 10:03:34-05:00,Cell Older 02 Day 207 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+059,Older 02,session 2,walk and swipe,2020-01-30 10:03:50-05:00,2020-01-30 10:04:50-05:00,Cell Older 02 Day 208 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,walk and swipe,2020-01-30 10:05:05-05:00,2020-01-30 10:06:05-05:00,Cell Older 02 Day 209 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,walk and swipe,2020-01-30 10:11:42-05:00,2020-01-30 10:12:42-05:00,Cell Older 02 Day 213 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,walk and swipe,2020-01-30 10:12:58-05:00,2020-01-30 10:13:58-05:00,Cell Older 02 Day 214 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+059,Older 02,session 2,walk and swipe,2020-01-30 10:14:16-05:00,2020-01-30 10:15:15-05:00,Cell Older 02 Day 215 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+067,Young 11,session 1,sit and swipe,2020-01-31 09:14:56-05:00,2020-01-31 09:15:57-05:00,Cell Young 11 Day 119 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+067,Young 11,session 1,sit and swipe,2020-01-31 09:16:21-05:00,2020-01-31 09:17:22-05:00,Cell Young 11 Day 120 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+067,Young 11,session 1,sit and swipe,2020-01-31 09:17:40-05:00,2020-01-31 09:18:41-05:00,Cell Young 11 Day 121 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+067,Young 11,session 1,sit and swipe,2020-01-31 09:27:38-05:00,2020-01-31 09:28:39-05:00,Cell Young 11 Day 126 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+067,Young 11,session 1,sit and swipe,2020-01-31 09:29:21-05:00,2020-01-31 09:30:22-05:00,Cell Young 11 Day 127 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+067,Young 11,session 1,sit and swipe,2020-01-31 09:30:45-05:00,2020-01-31 09:31:45-05:00,Cell Young 11 Day 128 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 1,walk and swipe,2020-01-31 09:19:40-05:00,2020-01-31 09:20:40-05:00,Cell Young 11 Day 122 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 1,walk and swipe,2020-01-31 09:21:32-05:00,2020-01-31 09:22:33-05:00,Cell Young 11 Day 123 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+067,Young 11,session 1,walk and swipe,2020-01-31 09:24:22-05:00,2020-01-31 09:25:22-05:00,Cell Young 11 Day 124 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 1,walk and swipe,2020-01-31 09:25:53-05:00,2020-01-31 09:26:53-05:00,Cell Young 11 Day 125 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 1,walk and swipe,2020-01-31 09:32:19-05:00,2020-01-31 09:33:19-05:00,Cell Young 11 Day 129 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 1,walk and swipe,2020-01-31 09:33:58-05:00,2020-01-31 09:34:58-05:00,Cell Young 11 Day 130 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 1,walk and swipe,2020-01-31 09:36:15-05:00,2020-01-31 09:37:15-05:00,Cell Young 11 Day 131 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,sit and swipe,2020-02-06 08:42:20-05:00,2020-02-06 08:43:19-05:00,Cell Young 11 Day 207 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+067,Young 11,session 2,sit and swipe,2020-02-06 08:43:37-05:00,2020-02-06 08:44:37-05:00,Cell Young 11 Day 208 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,sit and swipe,2020-02-06 08:44:52-05:00,,,No match within ±2 minutes,60.0
+067,Young 11,session 2,sit and swipe,2020-02-06 08:50:15-05:00,2020-02-06 08:51:15-05:00,Cell Young 11 Day 213 sit and swipe L distal thumb in and out,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,sit and swipe,2020-02-06 08:51:32-05:00,2020-02-06 08:52:32-05:00,Cell Young 11 Day 214 sit and swipe L distal thumb in and out,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,sit and swipe,2020-02-06 08:52:47-05:00,,,No match within ±2 minutes,59.0
+067,Young 11,session 2,walk and swipe,2020-02-06 08:37:55-05:00,2020-02-06 08:38:55-05:00,Cell Young 11 Day 204 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,walk and swipe,2020-02-06 08:39:29-05:00,2020-02-06 08:40:29-05:00,Cell Young 11 Day 205 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,walk and swipe,2020-02-06 08:40:58-05:00,2020-02-06 08:41:57-05:00,Cell Young 11 Day 206 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+067,Young 11,session 2,walk and swipe,2020-02-06 08:46:20-05:00,2020-02-06 08:47:20-05:00,Cell Young 11 Day 210 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,walk and swipe,2020-02-06 08:47:35-05:00,2020-02-06 08:48:35-05:00,Cell Young 11 Day 211 walk and swipe no distal thumb left,Matched with time difference of 60.0 seconds,60.0
+067,Young 11,session 2,walk and swipe,2020-02-06 08:48:52-05:00,2020-02-06 08:49:52-05:00,Cell Young 11 Day 212 walk and swipe distal L thumb out at beginning,Matched with time difference of 60.0 seconds,60.0
+075,Young 12,session 1,sit and swipe,2020-01-31 10:08:27-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,sit and swipe,2020-01-31 10:09:47-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,sit and swipe,2020-01-31 10:11:12-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,sit and swipe,2020-01-31 10:16:55-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,sit and swipe,2020-01-31 10:18:15-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,sit and swipe,2020-01-31 10:19:35-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,walk and swipe,2020-01-31 10:03:45-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,walk and swipe,2020-01-31 10:05:30-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,walk and swipe,2020-01-31 10:06:49-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,walk and swipe,2020-01-31 10:12:50-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,walk and swipe,2020-01-31 10:14:09-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 1,walk and swipe,2020-01-31 10:15:29-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,sit and swipe,2020-02-06 10:02:56-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,sit and swipe,2020-02-06 10:04:27-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,sit and swipe,2020-02-06 10:06:02-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,sit and swipe,2020-02-06 10:12:49-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,sit and swipe,2020-02-06 10:14:09-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,sit and swipe,2020-02-06 10:15:32-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,walk and swipe,2020-02-06 09:58:47-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,walk and swipe,2020-02-06 10:00:04-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,walk and swipe,2020-02-06 10:01:23-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,walk and swipe,2020-02-06 10:07:39-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,walk and swipe,2020-02-06 10:09:30-05:00,,,No match within ±2 minutes,60.0
+075,Young 12,session 2,walk and swipe,2020-02-06 10:11:13-05:00,,,No match within ±2 minutes,60.0
+083,Young 13,session 1,sit and swipe,2020-02-03 09:01:36-05:00,2020-02-03 09:02:36-05:00,Cell Young 13 Day 107 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 1,sit and swipe,2020-02-03 09:02:54-05:00,2020-02-03 09:03:54-05:00,Cell Young 13 Day 108 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 1,sit and swipe,2020-02-03 09:04:43-05:00,2020-02-03 09:05:43-05:00,Cell Young 13 Day 109 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 1,sit and swipe,2020-02-03 09:10:51-05:00,2020-02-03 09:11:52-05:00,Cell Young 13 Day 113 sit and swipe- feet messed up,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 1,sit and swipe,2020-02-03 09:12:07-05:00,2020-02-03 09:13:07-05:00,Cell Young 13 Day 114 sit and swipe feet messed up,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 1,sit and swipe,2020-02-03 09:13:22-05:00,2020-02-03 09:14:23-05:00,Cell Young 13 Day 115 sit and swipe feet messed up,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 1,walk and swipe,2020-02-03 08:57:29-05:00,2020-02-03 08:58:29-05:00,Cell Young 13 Day 104 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 1,walk and swipe,2020-02-03 08:58:46-05:00,2020-02-03 08:59:47-05:00,Cell Young 13 Day 105 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 1,walk and swipe,2020-02-03 09:00:06-05:00,2020-02-03 09:01:07-05:00,Cell Young 13 Day 106 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 1,walk and swipe,2020-02-03 09:06:46-05:00,2020-02-03 09:07:46-05:00,Cell Young 13 Day 110 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 1,walk and swipe,2020-02-03 09:08:00-05:00,2020-02-03 09:09:00-05:00,Cell Young 13 Day 111 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 1,walk and swipe,2020-02-03 09:09:15-05:00,2020-02-03 09:10:15-05:00,Cell Young 13 Day 112 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 2,sit and swipe,2020-02-10 10:14:41-05:00,2020-02-10 10:15:41-05:00,Cell Young 13 Day 219 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 2,sit and swipe,2020-02-10 10:15:58-05:00,2020-02-10 10:16:58-05:00,Cell Young 13 Day 220 sit and swipe LEs messed up marker ID.csv,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 2,sit and swipe,2020-02-10 10:17:12-05:00,2020-02-10 10:18:12-05:00,Cell Young 13 Day 221 sit and swipe LEs messed up marker ID.csv,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 2,sit and swipe,2020-02-10 10:22:33-05:00,2020-02-10 10:23:33-05:00,Cell Young 13 Day 225 sit and swipe feet messed up last 1000 frames,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 2,sit and swipe,2020-02-10 10:23:46-05:00,2020-02-10 10:24:46-05:00,Cell Young 13 Day 226 sit and swipe .csv,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 2,sit and swipe,2020-02-10 10:24:58-05:00,2020-02-10 10:25:59-05:00,Cell Young 13 Day 227 sit and swipe feet messed up first 1000 frames,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 2,walk and swipe,2020-02-10 10:18:31-05:00,2020-02-10 10:19:32-05:00,Cell Young 13 Day 222 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 2,walk and swipe,2020-02-10 10:19:53-05:00,2020-02-10 10:20:53-05:00,Cell Young 13 Day 223 walk and swipe,Matched with time difference of 60.0 seconds,59.0
+083,Young 13,session 2,walk and swipe,2020-02-10 10:21:12-05:00,2020-02-10 10:22:12-05:00,Cell Young 13 Day 224 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+083,Young 13,session 2,walk and swipe,2020-02-10 10:26:18-05:00,2020-02-10 10:27:19-05:00,Cell Young 13 Day 228 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 2,walk and swipe,2020-02-10 10:27:30-05:00,2020-02-10 10:28:31-05:00,Cell Young 13 Day 229 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+083,Young 13,session 2,walk and swipe,2020-02-10 10:28:42-05:00,2020-02-10 10:29:42-05:00,Cell Young 13 Day 230 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+091,Young 14,session 1,sit and swipe,2020-02-03 10:45:53-05:00,,,No match within ±2 minutes,59.0
+091,Young 14,session 1,sit and swipe,2020-02-03 10:47:08-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,sit and swipe,2020-02-03 10:48:25-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,sit and swipe,2020-02-03 10:54:15-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,sit and swipe,2020-02-03 10:55:32-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,sit and swipe,2020-02-03 10:56:48-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,walk and swipe,2020-02-03 10:50:03-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,walk and swipe,2020-02-03 10:51:29-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,walk and swipe,2020-02-03 10:52:49-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,walk and swipe,2020-02-03 10:58:55-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,walk and swipe,2020-02-03 11:02:12-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 1,walk and swipe,2020-02-03 11:03:42-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,sit and swipe,2020-02-10 08:50:39-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,sit and swipe,2020-02-10 08:52:02-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,sit and swipe,2020-02-10 08:53:16-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,sit and swipe,2020-02-10 08:58:28-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,sit and swipe,2020-02-10 08:59:41-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,sit and swipe,2020-02-10 09:00:54-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,walk and swipe,2020-02-10 08:54:34-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,walk and swipe,2020-02-10 08:55:49-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,walk and swipe,2020-02-10 08:57:02-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,walk and swipe,2020-02-10 09:02:13-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,walk and swipe,2020-02-10 09:03:23-05:00,,,No match within ±2 minutes,60.0
+091,Young 14,session 2,walk and swipe,2020-02-10 09:04:34-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,sit and swipe,2020-12-11 13:32:15-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,sit and swipe,2020-12-11 13:33:36-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,sit and swipe,2020-12-11 13:34:50-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,sit and swipe,2020-12-11 13:40:31-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,sit and swipe,2020-12-11 13:41:41-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,sit and swipe,2020-12-11 13:42:56-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,walk and swipe,2020-12-11 13:26:34-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,walk and swipe,2020-12-11 13:27:58-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,walk and swipe,2020-12-11 13:29:12-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,walk and swipe,2020-12-11 13:30:25-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,walk and swipe,2020-12-11 13:36:27-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,walk and swipe,2020-12-11 13:37:38-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 1,walk and swipe,2020-12-11 13:38:53-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,sit and swipe,2020-12-15 13:47:54-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,sit and swipe,2020-12-15 13:49:06-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,sit and swipe,2020-12-15 13:50:23-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,sit and swipe,2020-12-15 13:56:04-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,sit and swipe,2020-12-15 13:57:19-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,sit and swipe,2020-12-15 13:58:52-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:39:40-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:40:58-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:42:09-05:00,,,No match within ±2 minutes,79.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:44:54-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:46:13-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:51:59-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:53:13-05:00,,,No match within ±2 minutes,60.0
+1032,Young 39,session 2,walk and swipe,2020-12-15 13:54:27-05:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,sit and swipe,2019-06-20 18:20:53-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,sit and swipe,2019-06-20 18:22:25-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,sit and swipe,2019-06-20 18:23:42-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,sit and swipe,2019-06-20 18:29:46-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,sit and swipe,2019-06-20 18:31:05-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,sit and swipe,2019-06-20 18:32:34-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,walk and swipe,2019-06-20 18:15:54-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,walk and swipe,2019-06-20 18:17:11-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,walk and swipe,2019-06-20 18:18:27-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,walk and swipe,2019-06-20 18:26:26-04:00,,,No match within ±2 minutes,3.0
+1040,Young 03,session 1,walk and swipe,2019-06-20 18:26:47-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 1,walk and swipe,2019-06-20 18:28:06-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,sit and swipe,2019-06-21 11:16:22-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,sit and swipe,2019-06-21 11:17:38-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,sit and swipe,2019-06-21 11:18:53-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,sit and swipe,2019-06-21 11:24:40-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,sit and swipe,2019-06-21 11:25:56-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,sit and swipe,2019-06-21 11:27:10-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,walk and swipe,2019-06-21 11:09:25-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,walk and swipe,2019-06-21 11:11:32-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,walk and swipe,2019-06-21 11:12:57-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,walk and swipe,2019-06-21 11:14:31-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,walk and swipe,2019-06-21 11:20:28-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,walk and swipe,2019-06-21 11:21:39-04:00,,,No match within ±2 minutes,60.0
+1040,Young 03,session 2 new,walk and swipe,2019-06-21 11:22:53-04:00,,,No match within ±2 minutes,60.0
+10402,Young 40,session 1,sit and swipe,2020-12-15 11:14:25-05:00,2020-12-15 11:15:25-05:00,Cell Young 40 Day 120 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,sit and swipe,2020-12-15 11:15:43-05:00,2020-12-15 11:16:43-05:00,Cell Young 40 Day 121 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,sit and swipe,2020-12-15 11:16:55-05:00,,,No match within ±2 minutes,60.0
+10402,Young 40,session 1,sit and swipe,2020-12-15 11:18:05-05:00,2020-12-15 11:19:05-05:00,Cell Young 40 Day 123 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,sit and swipe,2020-12-15 11:23:47-05:00,2020-12-15 11:24:48-05:00,Cell Young 40 Day 127 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+10402,Young 40,session 1,sit and swipe,2020-12-15 11:25:01-05:00,2020-12-15 11:26:01-05:00,Cell Young 40 Day 128 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,sit and swipe,2020-12-15 11:26:14-05:00,2020-12-15 11:27:14-05:00,Cell Young 40 Day 129 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,walk and swipe,2020-12-15 11:19:36-05:00,2020-12-15 11:20:37-05:00,Cell Young 40 Day 124 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+10402,Young 40,session 1,walk and swipe,2020-12-15 11:20:48-05:00,2020-12-15 11:21:48-05:00,Cell Young 40 Day 125 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,walk and swipe,2020-12-15 11:21:59-05:00,2020-12-15 11:22:59-05:00,Cell Young 40 Day 126 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,walk and swipe,2020-12-15 11:27:51-05:00,2020-12-15 11:28:52-05:00,Cell Young 40 Day 130 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+10402,Young 40,session 1,walk and swipe,2020-12-15 11:29:08-05:00,2020-12-15 11:30:08-05:00,Cell Young 40 Day 131 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 1,walk and swipe,2020-12-15 11:30:25-05:00,2020-12-15 11:31:25-05:00,Cell Young 40 Day 132 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,sit and swipe,2020-12-18 16:22:48-05:00,2020-12-18 16:23:48-05:00,Cell Young 40 Day 204 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,sit and swipe,2020-12-18 16:24:05-05:00,2020-12-18 16:25:05-05:00,Cell Young 40 Day 205 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,sit and swipe,2020-12-18 16:25:20-05:00,2020-12-18 16:26:20-05:00,Cell Young 40 Day 206 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,sit and swipe,2020-12-18 16:26:32-05:00,2020-12-18 16:27:32-05:00,Cell Young 40 Day 207 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,sit and swipe,2020-12-18 16:32:53-05:00,2020-12-18 16:33:53-05:00,Cell Young 40 Day 211 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,sit and swipe,2020-12-18 16:34:08-05:00,2020-12-18 16:35:08-05:00,Cell Young 40 Day 212 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,sit and swipe,2020-12-18 16:35:27-05:00,2020-12-18 16:36:27-05:00,Cell Young 40 Day 213 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,walk and swipe,2020-12-18 16:28:29-05:00,2020-12-18 16:29:29-05:00,Cell Young 40 Day 208 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,walk and swipe,2020-12-18 16:29:51-05:00,2020-12-18 16:30:51-05:00,Cell Young 40 Day 209 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,walk and swipe,2020-12-18 16:31:12-05:00,2020-12-18 16:32:12-05:00,Cell Young 40 Day 210 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,walk and swipe,2020-12-18 16:36:59-05:00,2020-12-18 16:37:59-05:00,Cell Young 40 Day 214 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,walk and swipe,2020-12-18 16:38:13-05:00,2020-12-18 16:39:13-05:00,Cell Young 40 Day 215 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+10402,Young 40,session 2,walk and swipe,2020-12-18 16:39:27-05:00,2020-12-18 16:40:27-05:00,Cell Young 40 Day 216 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+1057,Young 41,session 1,sit and swipe,2020-12-15 14:54:09-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,sit and swipe,2020-12-15 14:55:40-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,sit and swipe,2020-12-15 14:56:53-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,sit and swipe,2020-12-15 14:58:05-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,sit and swipe,2020-12-15 15:03:51-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,sit and swipe,2020-12-15 15:05:44-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,sit and swipe,2020-12-15 15:13:05-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,walk and swipe,2020-12-15 14:59:39-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,walk and swipe,2020-12-15 15:00:52-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,walk and swipe,2020-12-15 15:02:14-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,walk and swipe,2020-12-15 15:07:22-05:00,,,No match within ±2 minutes,59.0
+1057,Young 41,session 1,walk and swipe,2020-12-15 15:09:00-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 1,walk and swipe,2020-12-15 15:10:13-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,sit and swipe,2021-02-25 16:26:49-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,sit and swipe,2021-02-25 16:28:04-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,sit and swipe,2021-02-25 16:29:15-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,sit and swipe,2021-02-25 16:34:39-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,sit and swipe,2021-02-25 16:35:54-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,sit and swipe,2021-02-25 16:37:06-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,walk and swipe,2021-02-25 16:21:28-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,walk and swipe,2021-02-25 16:22:42-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,walk and swipe,2021-02-25 16:23:57-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,walk and swipe,2021-02-25 16:25:18-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,walk and swipe,2021-02-25 16:30:39-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,walk and swipe,2021-02-25 16:31:52-05:00,,,No match within ±2 minutes,60.0
+1057,Young 41,session 2 new,walk and swipe,2021-02-25 16:33:10-05:00,,,No match within ±2 minutes,61.0
+109,Young 15 - Day 1,session 1,sit and swipe,2020-01-13 09:42:25-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,sit and swipe,2020-01-13 09:43:56-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,sit and swipe,2020-01-13 09:47:26-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,sit and swipe,2020-01-13 09:55:25-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,sit and swipe,2020-01-13 09:56:51-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,sit and swipe,2020-01-13 09:58:24-05:00,,,No match within ±2 minutes,45.0
+109,Young 15 - Day 1,session 1,walk and swipe,2020-01-13 09:49:26-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,walk and swipe,2020-01-13 09:50:46-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,walk and swipe,2020-01-13 09:53:36-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,walk and swipe,2020-01-13 09:59:49-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,walk and swipe,2020-01-13 10:03:02-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 1,walk and swipe,2020-01-13 10:04:22-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,sit and swipe,2020-01-27 08:47:27-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,sit and swipe,2020-01-27 08:48:47-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,sit and swipe,2020-01-27 08:50:04-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,sit and swipe,2020-01-27 08:57:27-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,sit and swipe,2020-01-27 08:58:46-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,sit and swipe,2020-01-27 09:00:14-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,walk and swipe,2020-01-27 08:51:29-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,walk and swipe,2020-01-27 08:52:44-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,walk and swipe,2020-01-27 08:54:39-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,walk and swipe,2020-01-27 08:55:54-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,walk and swipe,2020-01-27 09:01:37-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,walk and swipe,2020-01-27 09:02:54-05:00,,,No match within ±2 minutes,60.0
+109,Young 15 - Day 1,session 2,walk and swipe,2020-01-27 09:04:12-05:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,sit and swipe,2021-06-08 11:44:50-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,sit and swipe,2021-06-08 11:46:05-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,sit and swipe,2021-06-08 11:47:19-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,sit and swipe,2021-06-08 11:52:40-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,sit and swipe,2021-06-08 11:53:54-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,sit and swipe,2021-06-08 11:55:08-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,walk and swipe,2021-06-08 11:38:45-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,walk and swipe,2021-06-08 11:40:20-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,walk and swipe,2021-06-08 11:41:42-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,walk and swipe,2021-06-08 11:43:18-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,walk and swipe,2021-06-08 11:48:43-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,walk and swipe,2021-06-08 11:49:56-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 1 new,walk and swipe,2021-06-08 11:51:07-04:00,,,No match within ±2 minutes,61.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 07:13:16-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 07:14:34-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 07:15:48-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 07:17:03-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 07:22:24-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 07:23:39-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 07:24:50-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:12:22-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:13:34-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:14:51-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:20:52-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:22:44-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:24:01-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:25:17-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,sit and swipe,2021-06-15 11:26:37-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,walk and swipe,2021-06-15 07:18:28-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,walk and swipe,2021-06-15 07:19:41-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,walk and swipe,2021-06-15 07:20:55-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,walk and swipe,2021-06-15 07:26:16-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,walk and swipe,2021-06-15 07:27:30-04:00,,,No match within ±2 minutes,60.0
+1131,PD 05,session 2 new,walk and swipe,2021-06-15 07:28:42-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,sit and swipe,2021-06-11 06:08:15-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,sit and swipe,2021-06-11 06:09:40-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,sit and swipe,2021-06-11 06:10:55-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,sit and swipe,2021-06-11 06:12:29-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,sit and swipe,2021-06-11 06:16:52-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,sit and swipe,2021-06-11 06:18:05-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,sit and swipe,2021-06-11 06:19:23-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,walk and swipe,2021-06-11 06:02:57-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,walk and swipe,2021-06-11 06:04:18-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,walk and swipe,2021-06-11 06:05:35-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,walk and swipe,2021-06-11 06:06:50-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,walk and swipe,2021-06-11 06:14:03-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 1 new,walk and swipe,2021-06-11 06:15:25-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,sit and swipe,2021-06-18 05:27:36-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,sit and swipe,2021-06-18 05:28:47-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,sit and swipe,2021-06-18 05:29:58-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,sit and swipe,2021-06-18 05:31:14-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,sit and swipe,2021-06-18 05:37:41-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,sit and swipe,2021-06-18 05:38:53-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,sit and swipe,2021-06-18 05:40:06-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:22:27-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:23:50-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:25:03-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:26:16-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:32:37-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:33:49-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:35:05-04:00,,,No match within ±2 minutes,60.0
+1149,PD 06,session 2 new,walk and swipe,2021-06-18 05:36:30-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 1 new,walk and swipe,2021-06-15 11:07:05-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 1 new,walk and swipe,2021-06-15 11:08:19-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 1 new,walk and swipe,2021-06-15 11:09:34-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 1 new,walk and swipe,2021-06-15 11:10:50-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 1 new,walk and swipe,2021-06-15 11:16:55-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 1 new,walk and swipe,2021-06-15 11:18:08-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 1 new,walk and swipe,2021-06-15 11:19:23-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,sit and swipe,2021-06-18 11:41:21-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,sit and swipe,2021-06-18 11:42:35-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,sit and swipe,2021-06-18 11:43:47-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,sit and swipe,2021-06-18 11:45:02-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,sit and swipe,2021-06-18 11:51:19-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,sit and swipe,2021-06-18 11:52:32-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,sit and swipe,2021-06-18 11:53:47-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,walk and swipe,2021-06-18 11:46:39-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,walk and swipe,2021-06-18 11:47:55-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,walk and swipe,2021-06-18 11:49:13-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,walk and swipe,2021-06-18 11:55:42-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,walk and swipe,2021-06-18 11:56:55-04:00,,,No match within ±2 minutes,60.0
+1164,PD 08,session 2 new,walk and swipe,2021-06-18 11:58:14-04:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,sit and swipe,2020-02-19 10:47:55-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,sit and swipe,2020-02-19 10:49:10-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,sit and swipe,2020-02-19 10:50:24-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,sit and swipe,2020-02-19 10:55:50-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,sit and swipe,2020-02-19 10:57:02-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,sit and swipe,2020-02-19 10:58:18-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,walk and swipe,2020-02-19 10:43:36-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,walk and swipe,2020-02-19 10:44:59-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,walk and swipe,2020-02-19 10:46:14-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,walk and swipe,2020-02-19 10:51:49-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,walk and swipe,2020-02-19 10:53:07-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 1,walk and swipe,2020-02-19 10:54:22-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,sit and swipe,2020-02-26 10:01:44-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,sit and swipe,2020-02-26 10:03:00-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,sit and swipe,2020-02-26 10:04:15-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,sit and swipe,2020-02-26 10:12:32-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,sit and swipe,2020-02-26 10:13:45-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,sit and swipe,2020-02-26 10:14:56-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,walk and swipe,2020-02-26 09:53:54-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,walk and swipe,2020-02-26 09:56:35-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,walk and swipe,2020-02-26 10:00:10-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,walk and swipe,2020-02-26 10:05:34-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,walk and swipe,2020-02-26 10:09:56-05:00,,,No match within ±2 minutes,60.0
+117,Older 02,session 2,walk and swipe,2020-02-26 10:11:10-05:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,sit and swipe,2021-07-08 06:41:05-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,sit and swipe,2021-07-08 06:42:15-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,sit and swipe,2021-07-08 06:43:26-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,sit and swipe,2021-07-08 06:49:00-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,sit and swipe,2021-07-08 06:50:10-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,sit and swipe,2021-07-08 06:51:25-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,walk and swipe,2021-07-08 06:35:43-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,walk and swipe,2021-07-08 06:36:59-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,walk and swipe,2021-07-08 06:38:13-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,walk and swipe,2021-07-08 06:39:26-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,walk and swipe,2021-07-08 06:44:58-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,walk and swipe,2021-07-08 06:46:11-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 1 new,walk and swipe,2021-07-08 06:47:22-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,sit and swipe,2021-06-25 06:25:08-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,sit and swipe,2021-06-25 06:26:21-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,sit and swipe,2021-06-25 06:27:32-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,sit and swipe,2021-06-25 06:32:44-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,sit and swipe,2021-06-25 06:33:56-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,sit and swipe,2021-06-25 06:35:08-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,walk and swipe,2021-06-25 06:19:52-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,walk and swipe,2021-06-25 06:21:05-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,walk and swipe,2021-06-25 06:22:15-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,walk and swipe,2021-06-25 06:23:41-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,walk and swipe,2021-06-25 06:28:53-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,walk and swipe,2021-06-25 06:30:07-04:00,,,No match within ±2 minutes,60.0
+1206,PD 11,session 2 new,walk and swipe,2021-06-25 06:31:18-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,sit and swipe,2021-07-02 08:24:32-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,sit and swipe,2021-07-02 08:25:53-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,sit and swipe,2021-07-02 08:27:11-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,sit and swipe,2021-07-02 08:32:57-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,sit and swipe,2021-07-02 08:34:12-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,sit and swipe,2021-07-02 08:35:32-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,walk and swipe,2021-07-02 08:18:36-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,walk and swipe,2021-07-02 08:19:59-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,walk and swipe,2021-07-02 08:21:39-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,walk and swipe,2021-07-02 08:22:54-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,walk and swipe,2021-07-02 08:28:41-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,walk and swipe,2021-07-02 08:29:58-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 1 new,walk and swipe,2021-07-02 08:31:26-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,sit and swipe,2021-06-29 09:01:26-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,sit and swipe,2021-06-29 09:03:07-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,sit and swipe,2021-06-29 09:04:22-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,sit and swipe,2021-06-29 09:05:37-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,sit and swipe,2021-06-29 09:11:28-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,sit and swipe,2021-06-29 09:12:41-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,sit and swipe,2021-06-29 09:13:56-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,walk and swipe,2021-06-29 09:07:14-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,walk and swipe,2021-06-29 09:08:34-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,walk and swipe,2021-06-29 09:09:48-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,walk and swipe,2021-06-29 09:15:24-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,walk and swipe,2021-06-29 09:16:37-04:00,,,No match within ±2 minutes,60.0
+1230,PD 13,session 2 new,walk and swipe,2021-06-29 09:17:52-04:00,,,No match within ±2 minutes,64.0
+1230,PD 13,session 2 new,walk and swipe,2021-06-29 09:19:25-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,sit and swipe,2021-07-02 10:22:30-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,sit and swipe,2021-07-02 10:23:41-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,sit and swipe,2021-07-02 10:24:55-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,sit and swipe,2021-07-02 10:30:13-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,sit and swipe,2021-07-02 10:31:26-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,sit and swipe,2021-07-02 10:32:43-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,walk and swipe,2021-07-02 10:17:13-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,walk and swipe,2021-07-02 10:18:24-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,walk and swipe,2021-07-02 10:19:40-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,walk and swipe,2021-07-02 10:20:59-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,walk and swipe,2021-07-02 10:26:18-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,walk and swipe,2021-07-02 10:27:31-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 1 new,walk and swipe,2021-07-02 10:28:45-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:36:35-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:37:51-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:39:06-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:40:20-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:45:35-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:46:51-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:48:00-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,sit and swipe,2021-06-29 11:49:15-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,walk and swipe,2021-06-29 11:41:42-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,walk and swipe,2021-06-29 11:42:54-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,walk and swipe,2021-06-29 11:44:09-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,walk and swipe,2021-06-29 11:50:45-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,walk and swipe,2021-06-29 11:51:56-04:00,,,No match within ±2 minutes,60.0
+1248,PD 14,session 2 new,walk and swipe,2021-06-29 11:53:14-04:00,,,No match within ±2 minutes,60.0
+125,Young 16,session 1,sit and swipe,2020-02-21 09:29:36-05:00,2020-02-21 09:30:36-05:00,Cell Young 16 Day 123 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 1,sit and swipe,2020-02-21 09:30:57-05:00,2020-02-21 09:31:58-05:00,Cell Young 16 Day 124 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+125,Young 16,session 1,sit and swipe,2020-02-21 09:32:25-05:00,2020-02-21 09:33:25-05:00,Cell Young 16 Day 125 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 1,sit and swipe,2020-02-21 09:39:36-05:00,2020-02-21 09:40:36-05:00,Cell Young 16 Day 130 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 1,sit and swipe,2020-02-21 09:40:52-05:00,2020-02-21 09:41:53-05:00,Cell Young 16 Day 131 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+125,Young 16,session 1,sit and swipe,2020-02-21 09:42:11-05:00,2020-02-21 09:43:11-05:00,Cell Young 16 Day 132 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 1,sit and swipe,2020-02-28 09:16:44-05:00,,,No match within ±2 minutes,60.0
+125,Young 16,session 1,walk and swipe,2020-02-21 09:33:48-05:00,2020-02-21 09:34:49-05:00,Cell Young 16 Day 126 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+125,Young 16,session 1,walk and swipe,2020-02-21 09:35:05-05:00,2020-02-21 09:36:05-05:00,Cell Young 16 Day 127 walk and swipe,Matched with time difference of 60.0 seconds,59.0
+125,Young 16,session 1,walk and swipe,2020-02-21 09:36:45-05:00,2020-02-21 09:37:45-05:00,Cell Young 16 Day 128 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 1,walk and swipe,2020-02-21 09:43:38-05:00,2020-02-21 09:44:38-05:00,Cell Young 16 Day 133 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 1,walk and swipe,2020-02-21 09:44:57-05:00,2020-02-21 09:45:57-05:00,Cell Young 16 Day 134 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 1,walk and swipe,2020-02-21 09:46:13-05:00,2020-02-21 09:47:14-05:00,Cell Young 16 Day 135 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+125,Young 16,session 2,sit and swipe,2020-02-28 09:16:44-05:00,2020-02-28 09:17:45-05:00,Cell Young 16 Day 222 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+125,Young 16,session 2,sit and swipe,2020-02-28 09:18:01-05:00,2020-02-28 09:19:01-05:00,Cell Young 16 Day 223 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,sit and swipe,2020-02-28 09:19:17-05:00,2020-02-28 09:20:17-05:00,Cell Young 16 Day 224 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,sit and swipe,2020-02-28 09:24:37-05:00,2020-02-28 09:25:37-05:00,Cell Young 16 Day 228 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,sit and swipe,2020-02-28 09:25:54-05:00,2020-02-28 09:26:54-05:00,Cell Young 16 Day 229 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,sit and swipe,2020-02-28 09:27:11-05:00,2020-02-28 09:28:11-05:00,Cell Young 16 Day 230 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,walk and swipe,2020-02-28 09:12:42-05:00,2020-02-28 09:13:42-05:00,Cell Young 16 Day 219 walk swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,walk and swipe,2020-02-28 09:14:00-05:00,2020-02-28 09:15:00-05:00,Cell Young 16 Day 220 walk and swipe,Matched with time difference of 60.0 seconds,59.0
+125,Young 16,session 2,walk and swipe,2020-02-28 09:15:20-05:00,2020-02-28 09:16:20-05:00,Cell Young 16 Day 221 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,walk and swipe,2020-02-28 09:20:44-05:00,2020-02-28 09:21:44-05:00,Cell Young 16 Day 225 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+125,Young 16,session 2,walk and swipe,2020-02-28 09:21:59-05:00,2020-02-28 09:23:00-05:00,Cell Young 16 Day 226 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+125,Young 16,session 2,walk and swipe,2020-02-28 09:23:14-05:00,2020-02-28 09:24:14-05:00,Cell Young 16 Day 227 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+1263,PD 15,session 1 new,sit and swipe,2021-12-03 08:15:31-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,sit and swipe,2021-12-03 08:16:45-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,sit and swipe,2021-12-03 08:17:57-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,sit and swipe,2021-12-03 08:23:45-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,sit and swipe,2021-12-03 08:24:57-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,sit and swipe,2021-12-03 08:26:09-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,walk and swipe,2021-12-03 08:07:27-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,walk and swipe,2021-12-03 08:08:43-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,walk and swipe,2021-12-03 08:10:01-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,walk and swipe,2021-12-03 08:11:16-05:00,,,No match within ±2 minutes,215.0
+1263,PD 15,session 1 new,walk and swipe,2021-12-03 08:19:36-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,walk and swipe,2021-12-03 08:20:50-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 1 new,walk and swipe,2021-12-03 08:22:03-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 10:59:18-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:01:01-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:03:19-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:04:53-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:09:14-05:00,,,No match within ±2 minutes,25.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:10:27-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:12:43-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:15:42-05:00,,,No match within ±2 minutes,61.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:18:28-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,sit and swipe,2021-11-30 11:20:02-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:06:38-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:07:58-05:00,,,No match within ±2 minutes,59.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:14:07-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:21:37-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:22:59-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:24:21-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:25:59-05:00,,,No match within ±2 minutes,60.0
+1263,PD 15,session 2 new,walk and swipe,2021-11-30 11:27:21-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,sit and swipe,2021-12-20 23:59:37-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,sit and swipe,2021-12-21 00:01:07-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,sit and swipe,2021-12-21 00:03:11-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,sit and swipe,2021-12-21 00:04:24-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,sit and swipe,2021-12-21 00:13:44-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,sit and swipe,2021-12-21 00:14:59-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,sit and swipe,2021-12-21 00:16:15-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,walk and swipe,2021-12-21 00:07:32-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,walk and swipe,2021-12-21 00:09:00-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,walk and swipe,2021-12-21 00:11:31-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,walk and swipe,2021-12-21 00:18:02-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,walk and swipe,2021-12-21 00:20:00-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,walk and swipe,2021-12-21 00:21:14-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 1 new,walk and swipe,2021-12-21 00:22:35-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,sit and swipe,2021-12-23 23:58:16-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,sit and swipe,2021-12-23 23:59:33-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,sit and swipe,2021-12-24 00:00:49-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,sit and swipe,2021-12-24 00:02:07-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,sit and swipe,2021-12-24 00:07:32-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,sit and swipe,2021-12-24 00:08:47-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,sit and swipe,2021-12-24 00:10:05-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,walk and swipe,2021-12-24 00:03:36-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,walk and swipe,2021-12-24 00:04:50-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,walk and swipe,2021-12-24 00:06:04-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,walk and swipe,2021-12-24 00:11:39-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,walk and swipe,2021-12-24 00:12:56-05:00,,,No match within ±2 minutes,60.0
+1313,PD 18,session 2 new,walk and swipe,2021-12-24 00:14:10-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,sit and swipe,2021-12-21 02:22:52-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,sit and swipe,2021-12-21 02:24:34-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,sit and swipe,2021-12-21 02:25:51-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,sit and swipe,2021-12-21 02:27:06-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,sit and swipe,2021-12-21 02:32:42-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,sit and swipe,2021-12-21 02:34:01-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,sit and swipe,2021-12-21 02:35:20-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,walk and swipe,2021-12-21 02:28:29-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,walk and swipe,2021-12-21 02:29:43-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,walk and swipe,2021-12-21 02:31:02-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,walk and swipe,2021-12-21 02:36:51-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,walk and swipe,2021-12-21 02:38:06-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 1 new,walk and swipe,2021-12-21 02:39:23-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,sit and swipe,2021-12-23 19:26:05-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,sit and swipe,2021-12-23 19:27:20-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,sit and swipe,2021-12-23 19:28:40-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,sit and swipe,2021-12-23 19:34:29-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,sit and swipe,2021-12-23 19:36:24-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,sit and swipe,2021-12-23 19:37:42-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,walk and swipe,2021-12-23 19:20:29-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,walk and swipe,2021-12-23 19:21:49-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,walk and swipe,2021-12-23 19:23:06-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,walk and swipe,2021-12-23 19:24:24-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,walk and swipe,2021-12-23 19:30:17-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,walk and swipe,2021-12-23 19:31:33-05:00,,,No match within ±2 minutes,60.0
+1321,PD19,session 2 new,walk and swipe,2021-12-23 19:32:50-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,sit and swipe,2020-02-21 10:36:27-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,sit and swipe,2020-02-21 10:37:52-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,sit and swipe,2020-02-21 10:39:10-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,sit and swipe,2020-02-21 10:44:45-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,sit and swipe,2020-02-21 10:46:03-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,sit and swipe,2020-02-21 10:47:23-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,walk and swipe,2020-02-21 10:40:31-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,walk and swipe,2020-02-21 10:41:51-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,walk and swipe,2020-02-21 10:43:16-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,walk and swipe,2020-02-21 10:48:45-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,walk and swipe,2020-02-21 10:50:04-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 1,walk and swipe,2020-02-21 10:51:21-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,sit and swipe,2020-03-04 10:18:03-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,sit and swipe,2020-03-04 10:19:21-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,sit and swipe,2020-03-04 10:20:39-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,sit and swipe,2020-03-04 10:26:16-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,sit and swipe,2020-03-04 10:27:36-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,sit and swipe,2020-03-04 10:28:55-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,walk and swipe,2020-03-04 10:13:59-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,walk and swipe,2020-03-04 10:15:17-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,walk and swipe,2020-03-04 10:16:33-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,walk and swipe,2020-03-04 10:22:08-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,walk and swipe,2020-03-04 10:23:29-05:00,,,No match within ±2 minutes,60.0
+133,Young 17,session 2,walk and swipe,2020-03-04 10:24:49-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,sit and swipe,2022-01-14 19:28:07-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,sit and swipe,2022-01-14 19:29:19-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,sit and swipe,2022-01-14 19:30:37-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,sit and swipe,2022-01-14 19:33:15-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,sit and swipe,2022-01-14 19:34:28-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,sit and swipe,2022-01-14 19:37:03-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,walk and swipe,2022-01-14 19:22:52-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,walk and swipe,2022-01-14 19:24:07-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,walk and swipe,2022-01-14 19:25:20-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,walk and swipe,2022-01-14 19:26:36-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,walk and swipe,2022-01-14 19:32:02-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,walk and swipe,2022-01-14 19:35:49-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 1 new,walk and swipe,2022-01-14 19:38:19-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,sit and swipe,2021-12-31 19:11:00-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,sit and swipe,2021-12-31 19:12:17-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,sit and swipe,2021-12-31 19:13:37-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,sit and swipe,2021-12-31 19:19:41-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,sit and swipe,2021-12-31 19:20:57-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,sit and swipe,2021-12-31 19:22:10-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,walk and swipe,2021-12-31 19:04:34-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,walk and swipe,2021-12-31 19:06:30-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,walk and swipe,2021-12-31 19:07:53-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,walk and swipe,2021-12-31 19:09:11-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,walk and swipe,2021-12-31 19:15:30-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,walk and swipe,2021-12-31 19:16:46-05:00,,,No match within ±2 minutes,60.0
+1339,PD20,session 2 new,walk and swipe,2021-12-31 19:18:08-05:00,,,No match within ±2 minutes,59.0
+141,Young 15 Day 2,session 1,sit and swipe,2020-02-19 09:15:43-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,sit and swipe,2020-02-19 09:17:04-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,sit and swipe,2020-02-19 09:18:23-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,sit and swipe,2020-02-19 09:23:56-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,sit and swipe,2020-02-19 09:25:21-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,sit and swipe,2020-02-19 09:26:37-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,walk and swipe,2020-02-19 09:11:32-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,walk and swipe,2020-02-19 09:12:58-05:00,,,No match within ±2 minutes,59.0
+141,Young 15 Day 2,session 1,walk and swipe,2020-02-19 09:14:18-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,walk and swipe,2020-02-19 09:19:47-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,walk and swipe,2020-02-19 09:21:09-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 1,walk and swipe,2020-02-19 09:22:29-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,sit and swipe,2020-02-26 08:47:37-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,sit and swipe,2020-02-26 08:48:53-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,sit and swipe,2020-02-26 08:50:07-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,sit and swipe,2020-02-26 08:55:23-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,sit and swipe,2020-02-26 08:56:40-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,sit and swipe,2020-02-26 08:57:54-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,walk and swipe,2020-02-26 08:51:27-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,walk and swipe,2020-02-26 08:52:41-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,walk and swipe,2020-02-26 08:53:58-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,walk and swipe,2020-02-26 08:59:16-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,walk and swipe,2020-02-26 09:02:45-05:00,,,No match within ±2 minutes,60.0
+141,Young 15 Day 2,session 2,walk and swipe,2020-02-26 09:03:59-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,sit and swipe,2020-02-28 10:28:38-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,sit and swipe,2020-02-28 10:29:59-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,sit and swipe,2020-02-28 10:31:19-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,sit and swipe,2020-02-28 10:36:48-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,sit and swipe,2020-02-28 10:38:07-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,sit and swipe,2020-02-28 10:39:26-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,walk and swipe,2020-02-28 10:23:00-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,walk and swipe,2020-02-28 10:24:23-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,walk and swipe,2020-02-28 10:25:41-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,walk and swipe,2020-02-28 10:32:42-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,walk and swipe,2020-02-28 10:34:01-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 1,walk and swipe,2020-02-28 10:35:20-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,sit and swipe,2020-03-06 09:54:45-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,sit and swipe,2020-03-06 09:56:08-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,sit and swipe,2020-03-06 09:57:28-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,sit and swipe,2020-03-06 10:02:59-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,sit and swipe,2020-03-06 10:04:18-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,sit and swipe,2020-03-06 10:05:40-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,walk and swipe,2020-03-06 09:50:33-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,walk and swipe,2020-03-06 09:51:53-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,walk and swipe,2020-03-06 09:53:18-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,walk and swipe,2020-03-06 09:58:51-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,walk and swipe,2020-03-06 10:00:17-05:00,,,No match within ±2 minutes,60.0
+158,Young 18,session 2,walk and swipe,2020-03-06 10:01:35-05:00,,,No match within ±2 minutes,60.0
+166,Young 19,session 1,sit and swipe,2020-03-04 09:00:05-05:00,2020-03-04 09:01:05-05:00,Cell Young 19 day 1 Cal 08 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,sit and swipe,2020-03-04 09:01:22-05:00,2020-03-04 09:02:22-05:00,Cell Young 19 day 1 Cal 09 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,sit and swipe,2020-03-04 09:02:49-05:00,2020-03-04 09:03:49-05:00,Cell Young 19 day 1 Cal 10 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,sit and swipe,2020-03-04 09:09:09-05:00,2020-03-04 09:10:09-05:00,Cell Young 19 day 1 Cal 14 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,sit and swipe,2020-03-04 09:10:36-05:00,2020-03-04 09:11:36-05:00,Cell Young 19 day 1 Cal 15 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,sit and swipe,2020-03-04 09:11:55-05:00,2020-03-04 09:12:55-05:00,Cell Young 19 day 1 Cal 16 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,walk and swipe,2020-03-04 09:04:20-05:00,2020-03-04 09:05:20-05:00,Cell Young 19 day 1 Cal 11 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,walk and swipe,2020-03-04 09:05:54-05:00,2020-03-04 09:06:56-05:00,Cell Young 19 day 1 Cal 12 walk and swipe,Matched with time difference of 62.0 seconds,60.0
+166,Young 19,session 1,walk and swipe,2020-03-04 09:07:39-05:00,2020-03-04 09:08:40-05:00,Cell Young 19 day 1 Cal 13 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+166,Young 19,session 1,walk and swipe,2020-03-04 09:13:23-05:00,2020-03-04 09:14:23-05:00,Cell Young 19 day 1 Cal 17 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,walk and swipe,2020-03-04 09:14:41-05:00,2020-03-04 09:15:41-05:00,Cell Young 19 day 1 Cal 18 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 1,walk and swipe,2020-03-04 09:15:57-05:00,2020-03-04 09:16:57-05:00,Cell Young 19 day 1 Cal 19 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,sit and swipe,2020-03-06 08:42:51-05:00,2020-03-06 08:43:51-05:00,Cell Young 19 Day 207 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,sit and swipe,2020-03-06 08:44:13-05:00,2020-03-06 08:45:13-05:00,Cell Young 19 Day 208 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,sit and swipe,2020-03-06 08:45:35-05:00,2020-03-06 08:46:35-05:00,Cell Young 19 Day 209 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,sit and swipe,2020-03-06 08:52:29-05:00,2020-03-06 08:53:30-05:00,Cell Young 19 Day 213 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+166,Young 19,session 2,sit and swipe,2020-03-06 08:53:54-05:00,2020-03-06 08:54:54-05:00,Cell Young 19 Day 214 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,sit and swipe,2020-03-06 08:55:16-05:00,2020-03-06 08:56:16-05:00,Cell Young 19 Day 215 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,walk and swipe,2020-03-06 08:38:41-05:00,2020-03-06 08:39:41-05:00,Cell Young 19 Day 204 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,walk and swipe,2020-03-06 08:40:02-05:00,2020-03-06 08:41:02-05:00,Cell Young 19 Day 205 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+166,Young 19,session 2,walk and swipe,2020-03-06 08:41:25-05:00,2020-03-06 08:42:26-05:00,Cell Young 19 Day 206 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+166,Young 19,session 2,walk and swipe,2020-03-06 08:47:02-05:00,2020-03-06 08:48:03-05:00,Cell Young 19 Day 210 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+166,Young 19,session 2,walk and swipe,2020-03-06 08:48:24-05:00,2020-03-06 08:49:25-05:00,Cell Young 19 Day 211 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+166,Young 19,session 2,walk and swipe,2020-03-06 08:49:53-05:00,2020-03-06 08:50:53-05:00,Cell Young 19 Day 212 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,sit and swipe,2020-03-09 08:52:22-04:00,2020-03-09 08:53:22-04:00,Cell Young 20 Day 1 Cal 07 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,sit and swipe,2020-03-09 08:54:13-04:00,2020-03-09 08:55:13-04:00,Cell Young 20 Day 1 Cal 08 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,sit and swipe,2020-03-09 08:55:29-04:00,2020-03-09 08:56:29-04:00,Cell Young 20 Day 1 Cal 09 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,sit and swipe,2020-03-09 09:00:54-04:00,2020-03-09 09:01:55-04:00,Cell Young 20 Day 1 Cal 13 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+174,Young 20,session 1,sit and swipe,2020-03-09 09:02:11-04:00,2020-03-09 09:03:11-04:00,Cell Young 20 Day 1 Cal 14 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,sit and swipe,2020-03-09 09:03:30-04:00,2020-03-09 09:04:30-04:00,Cell Young 20 Day 1 Cal 15 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,walk and swipe,2020-03-09 08:48:03-04:00,2020-03-09 08:49:04-04:00,Cell Young 20 Day 1 Cal 04 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+174,Young 20,session 1,walk and swipe,2020-03-09 08:49:24-04:00,2020-03-09 08:50:24-04:00,Cell Young 20 Day 1 Cal 05 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,walk and swipe,2020-03-09 08:50:41-04:00,2020-03-09 08:51:42-04:00,Cell Young 20 Day 1 Cal 06 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+174,Young 20,session 1,walk and swipe,2020-03-09 08:56:53-04:00,2020-03-09 08:57:53-04:00,Cell Young 20 Day 1 Cal 10 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,walk and swipe,2020-03-09 08:58:12-04:00,2020-03-09 08:59:12-04:00,Cell Young 20 Day 1 Cal 11 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 1,walk and swipe,2020-03-09 08:59:29-04:00,2020-03-09 09:00:30-04:00,Cell Young 20 Day 1 Cal 12 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+174,Young 20,session 2 new,sit and swipe,2021-02-25 17:49:01-05:00,2021-02-25 17:50:01-05:00,Cell Young 20 Day 223 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,sit and swipe,2021-02-25 17:50:16-05:00,2021-02-25 17:51:16-05:00,Cell Young 20 Day 224 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,sit and swipe,2021-02-25 17:51:28-05:00,2021-02-25 17:52:29-05:00,Cell Young 20 Day 225 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+174,Young 20,session 2 new,sit and swipe,2021-02-25 17:56:46-05:00,2021-02-25 17:57:46-05:00,Cell Young 20 Day 229 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,sit and swipe,2021-02-25 17:57:58-05:00,2021-02-25 17:58:58-05:00,Cell Young 20 Day 230 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,sit and swipe,2021-02-25 17:59:10-05:00,2021-02-25 18:00:10-05:00,Cell Young 20 Day 231 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,walk and swipe,2021-02-25 17:43:52-05:00,2021-02-25 17:44:53-05:00,Cell Young 20 Day 219 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+174,Young 20,session 2 new,walk and swipe,2021-02-25 17:45:05-05:00,2021-02-25 17:46:05-05:00,Cell Young 20 Day 220 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,walk and swipe,2021-02-25 17:46:19-05:00,2021-02-25 17:47:19-05:00,Cell Young 20 Day 221 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,walk and swipe,2021-02-25 17:47:32-05:00,2021-02-25 17:48:33-05:00,Cell Young 20 Day 222 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+174,Young 20,session 2 new,walk and swipe,2021-02-25 17:52:53-05:00,2021-02-25 17:53:53-05:00,Cell Young 20 Day 226 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,walk and swipe,2021-02-25 17:54:06-05:00,2021-02-25 17:55:06-05:00,Cell Young 20 Day 227 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+174,Young 20,session 2 new,walk and swipe,2021-02-25 17:55:20-05:00,2021-02-25 17:56:20-05:00,Cell Young 20 Day 228 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,sit and swipe,2020-03-09 09:42:36-04:00,2020-03-09 09:43:36-04:00,Cell Young 21 Day 104 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,sit and swipe,2020-03-09 09:43:58-04:00,2020-03-09 09:44:58-04:00,Cell Young 21 Day 105 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,sit and swipe,2020-03-09 09:45:15-04:00,2020-03-09 09:46:15-04:00,Cell Young 21 Day 106 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,sit and swipe,2020-03-09 09:50:36-04:00,2020-03-09 09:51:37-04:00,Cell Young 21 Day 110 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+182,Young 21,session 1,sit and swipe,2020-03-09 09:56:24-04:00,2020-03-09 09:57:24-04:00,Cell Young 21 Day 112 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,sit and swipe,2020-03-09 09:57:42-04:00,2020-03-09 09:58:42-04:00,Cell Young 21 Day 113 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,walk and swipe,2020-03-09 09:46:36-04:00,2020-03-09 09:47:36-04:00,Cell Young 21 Day 107 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,walk and swipe,2020-03-09 09:47:57-04:00,2020-03-09 09:48:58-04:00,Cell Young 21 Day 108 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+182,Young 21,session 1,walk and swipe,2020-03-09 09:49:15-04:00,2020-03-09 09:50:15-04:00,Cell Young 21 Day 109 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,walk and swipe,2020-03-09 09:59:56-04:00,2020-03-09 10:00:57-04:00,Cell Young 21 Day 114 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+182,Young 21,session 1,walk and swipe,2020-03-09 10:01:14-04:00,2020-03-09 10:02:14-04:00,Cell Young 21 Day 115 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 1,walk and swipe,2020-03-09 10:02:34-04:00,2020-03-09 10:03:34-04:00,Cell Young 21 Day 116 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,sit and swipe,2020-10-27 10:09:52-04:00,2020-10-27 10:10:53-04:00,Cell Young 21 Day 226 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+182,Young 21,session 2,sit and swipe,2020-10-27 10:11:05-04:00,2020-10-27 10:12:06-04:00,Cell Young 21 Day 227 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+182,Young 21,session 2,sit and swipe,2020-10-27 10:12:22-04:00,2020-10-27 10:13:23-04:00,Cell Young 21 Day 228 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+182,Young 21,session 2,sit and swipe,2020-10-27 10:18:01-04:00,2020-10-27 10:19:01-04:00,Cell Young 21 Day 232 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,sit and swipe,2020-10-27 10:19:13-04:00,2020-10-27 10:20:14-04:00,Cell Young 21 Day 233 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+182,Young 21,session 2,sit and swipe,2020-10-27 10:20:25-04:00,2020-10-27 10:21:25-04:00,Cell Young 21 Day 234 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,walk and swipe,2020-10-27 10:04:24-04:00,2020-10-27 10:05:24-04:00,Cell Young 21 Day 223 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,walk and swipe,2020-10-27 10:05:45-04:00,2020-10-27 10:06:45-04:00,Cell Young 21 Day 224 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,walk and swipe,2020-10-27 10:08:25-04:00,2020-10-27 10:09:25-04:00,Cell Young 21 Day 225 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,walk and swipe,2020-10-27 10:13:43-04:00,2020-10-27 10:14:43-04:00,Cell Young 21 Day 229 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,walk and swipe,2020-10-27 10:14:58-04:00,2020-10-27 10:15:58-04:00,Cell Young 21 Day 230 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+182,Young 21,session 2,walk and swipe,2020-10-27 10:16:35-04:00,2020-10-27 10:17:35-04:00,Cell Young 21 Day 231 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,sit and swipe,2020-11-09 09:29:09-05:00,2020-11-09 09:30:09-05:00,Cell Young 22 Day 118 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,sit and swipe,2020-11-09 09:30:41-05:00,2020-11-09 09:31:41-05:00,Cell Young 22 Day 119 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,sit and swipe,2020-11-09 09:31:58-05:00,2020-11-09 09:32:58-05:00,Cell Young 22 Day 120 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,sit and swipe,2020-11-09 09:46:26-05:00,2020-11-09 09:47:26-05:00,Cell Young 22 Day 124 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,sit and swipe,2020-11-09 09:47:41-05:00,2020-11-09 09:48:41-05:00,Cell Young 22 Day 125 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,sit and swipe,2020-11-09 09:48:56-05:00,2020-11-09 09:49:56-05:00,Cell Young 22 Day 126 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,walk and swipe,2020-11-09 09:33:19-05:00,2020-11-09 09:34:18-05:00,Cell Young 22 Day 121 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+190,Young 22,session 1,walk and swipe,2020-11-09 09:34:34-05:00,2020-11-09 09:35:34-05:00,Cell Young 22 Day 122 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,walk and swipe,2020-11-09 09:44:43-05:00,2020-11-09 09:45:44-05:00,Cell Young 22 Day 123 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+190,Young 22,session 1,walk and swipe,2020-11-09 09:50:16-05:00,2020-11-09 09:51:16-05:00,Cell Young 22 Day 127 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,walk and swipe,2020-11-09 09:51:32-05:00,2020-11-09 09:52:32-05:00,Cell Young 22 Day 128 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 1,walk and swipe,2020-11-09 09:52:47-05:00,2020-11-09 09:53:47-05:00,Cell Young 22 Day 129 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,sit and swipe,2020-11-23 08:36:42-05:00,2020-11-23 08:37:42-05:00,Cell Young 22 Day 204 sit and swipe.csv,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,sit and swipe,2020-11-23 08:38:01-05:00,2020-11-23 08:39:00-05:00,Cell Young 22 Day 205 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+190,Young 22,session 2,sit and swipe,2020-11-23 08:39:19-05:00,2020-11-23 08:40:19-05:00,Cell Young 22 Day 206 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,sit and swipe,2020-11-23 08:50:28-05:00,2020-11-23 08:51:28-05:00,Cell Young 22 Day 212 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,sit and swipe,2020-11-23 08:53:16-05:00,2020-11-23 08:54:16-05:00,Cell Young 22 Day 213 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,sit and swipe,2020-11-23 08:54:33-05:00,2020-11-23 08:55:33-05:00,Cell Young 22 Day 214 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,walk and swipe,2020-11-23 08:46:24-05:00,2020-11-23 08:47:24-05:00,Cell Young 22 Day 209 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,walk and swipe,2020-11-23 08:47:43-05:00,2020-11-23 08:48:43-05:00,Cell Young 22 Day 210 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,walk and swipe,2020-11-23 08:49:03-05:00,2020-11-23 08:50:02-05:00,Cell Young 22 Day 211 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+190,Young 22,session 2,walk and swipe,2020-11-23 08:55:59-05:00,2020-11-23 08:56:59-05:00,Cell Young 22 Day 215 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,walk and swipe,2020-11-23 08:57:18-05:00,2020-11-23 08:58:18-05:00,Cell Young 22 Day 216 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+190,Young 22,session 2,walk and swipe,2020-11-23 08:58:37-05:00,2020-11-23 08:59:37-05:00,Cell Young 22 Day 217 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 1,sit and swipe,2019-06-25 18:27:52-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 1,sit and swipe,2019-06-25 18:29:17-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 1,sit and swipe,2019-06-25 18:30:34-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 1,sit and swipe,2019-06-25 18:36:34-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 1,sit and swipe,2019-06-25 18:37:55-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 1,sit and swipe,2019-06-25 18:39:15-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 1,walk and swipe,2019-06-25 18:32:03-04:00,2019-06-25 18:33:03-04:00,Walk and Swipe01.csv,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 1,walk and swipe,2019-06-25 18:33:31-04:00,2019-06-25 18:34:31-04:00,Walk and Swipe02.csv,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 1,walk and swipe,2019-06-25 18:35:02-04:00,2019-06-25 18:36:02-04:00,Walk and Swipe03.csv,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 1,walk and swipe,2019-06-25 18:41:17-04:00,2019-06-25 18:42:17-04:00,Walk and Swipe04.csv,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 1,walk and swipe,2019-06-25 18:42:38-04:00,2019-06-25 18:43:38-04:00,Walk and Swipe05.csv,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 1,walk and swipe,2019-06-25 18:45:21-04:00,2019-06-25 18:46:22-04:00,Walk and Swipe06.csv,Matched with time difference of 61.0 seconds,60.0
+208,Young 05,session 2,sit and swipe,2019-06-26 15:27:54-04:00,2019-06-26 15:27:07-04:00,Sit and Swipe03.csv,Matched with time difference of 47.0 seconds,60.0
+208,Young 05,session 2,sit and swipe,2019-06-26 15:29:14-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 2,sit and swipe,2019-06-26 15:30:33-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 2,sit and swipe,2019-06-26 15:36:07-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 2,sit and swipe,2019-06-26 15:37:26-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 2,sit and swipe,2019-06-26 15:38:44-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 2,walk and swipe,2019-06-26 15:23:16-04:00,,,No match within ±2 minutes,57.0
+208,Young 05,session 2,walk and swipe,2019-06-26 15:24:39-04:00,,,No match within ±2 minutes,60.0
+208,Young 05,session 2,walk and swipe,2019-06-26 15:26:07-04:00,2019-06-26 15:27:07-04:00,Walk and Swipe03.csv,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 2,walk and swipe,2019-06-26 15:32:02-04:00,2019-06-26 15:33:03-04:00,Walk and Swipe04.csv,Matched with time difference of 61.0 seconds,60.0
+208,Young 05,session 2,walk and swipe,2019-06-26 15:33:24-04:00,2019-06-26 15:34:24-04:00,Walk and Swipe05.csv,Matched with time difference of 60.0 seconds,60.0
+208,Young 05,session 2,walk and swipe,2019-06-26 15:34:41-04:00,2019-06-26 15:35:41-04:00,Walk and Swipe06.csv,Matched with time difference of 60.0 seconds,60.0
+216,Young 23,session 1,sit and swipe,2020-11-09 10:55:48-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,sit and swipe,2020-11-09 10:57:04-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,sit and swipe,2020-11-09 10:58:21-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,sit and swipe,2020-11-09 11:03:49-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,sit and swipe,2020-11-09 11:05:05-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,sit and swipe,2020-11-09 11:06:21-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,walk and swipe,2020-11-09 10:51:53-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,walk and swipe,2020-11-09 10:53:09-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,walk and swipe,2020-11-09 10:54:25-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,walk and swipe,2020-11-09 10:59:47-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,walk and swipe,2020-11-09 11:01:06-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 1,walk and swipe,2020-11-09 11:02:25-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,sit and swipe,2020-11-23 10:03:36-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,sit and swipe,2020-11-23 10:04:53-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,sit and swipe,2020-11-23 10:06:08-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,sit and swipe,2020-11-23 10:11:23-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,sit and swipe,2020-11-23 10:12:50-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,sit and swipe,2020-11-23 10:14:05-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,walk and swipe,2020-11-23 10:07:27-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,walk and swipe,2020-11-23 10:08:44-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,walk and swipe,2020-11-23 10:09:59-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,walk and swipe,2020-11-23 10:15:23-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,walk and swipe,2020-11-23 10:16:48-05:00,,,No match within ±2 minutes,60.0
+216,Young 23,session 2,walk and swipe,2020-11-23 10:18:04-05:00,,,No match within ±2 minutes,60.0
+224,Young 24,session 1,sit and swipe,2020-11-10 09:23:59-05:00,2020-11-10 09:24:59-05:00,Cell Young 24 Day 113 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,sit and swipe,2020-11-10 09:25:24-05:00,2020-11-10 09:26:24-05:00,Cell Young 24 Day 114 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,sit and swipe,2020-11-10 09:26:49-05:00,2020-11-10 09:27:49-05:00,Cell Young 24 Day 115 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,sit and swipe,2020-11-10 09:33:49-05:00,2020-11-10 09:34:49-05:00,Cell Young 24 Day 119 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,sit and swipe,2020-11-10 09:35:11-05:00,2020-11-10 09:36:11-05:00,Cell Young 24 Day 120 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,sit and swipe,2020-11-10 09:36:41-05:00,2020-11-10 09:37:41-05:00,Cell Young 24 Day 121 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,walk and swipe,2020-11-10 09:18:39-05:00,2020-11-10 09:19:39-05:00,Cell Young 24 Day 110 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,walk and swipe,2020-11-10 09:20:42-05:00,2020-11-10 09:21:42-05:00,Cell Young 24 Day 111 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,walk and swipe,2020-11-10 09:22:15-05:00,2020-11-10 09:23:15-05:00,Cell Young 24 Day 112 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,walk and swipe,2020-11-10 09:28:19-05:00,2020-11-10 09:29:19-05:00,Cell Young 24 Day 116 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,walk and swipe,2020-11-10 09:29:40-05:00,2020-11-10 09:30:40-05:00,Cell Young 24 Day 117 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 1,walk and swipe,2020-11-10 09:31:53-05:00,2020-11-10 09:32:53-05:00,Cell Young 24 Day 118 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,sit and swipe,2020-11-17 10:52:13-05:00,,,No match within ±2 minutes,60.0
+224,Young 24,session 2,sit and swipe,2020-11-17 10:53:33-05:00,2020-11-17 10:54:33-05:00,Cell Young 24 Day 225 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,sit and swipe,2020-11-17 10:57:49-05:00,2020-11-17 10:58:49-05:00,Cell Young 24 Day 226 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,sit and swipe,2020-11-17 11:02:59-05:00,2020-11-17 11:04:00-05:00,Cell Young 24 Day 230 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+224,Young 24,session 2,sit and swipe,2020-11-17 11:04:14-05:00,2020-11-17 11:05:15-05:00,Cell Young 24 Day 231 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+224,Young 24,session 2,sit and swipe,2020-11-17 11:05:29-05:00,2020-11-17 11:06:29-05:00,Cell Young 24 Day 232 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,sit and swipe,2020-11-17 11:11:23-05:00,2020-11-17 11:12:23-05:00,Cell Young 24 Day 236 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,walk and swipe,2020-11-17 10:59:10-05:00,2020-11-17 11:00:10-05:00,Cell Young 24 Day 227 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,walk and swipe,2020-11-17 11:00:24-05:00,2020-11-17 11:01:24-05:00,Cell Young 24 Day 228 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,walk and swipe,2020-11-17 11:01:39-05:00,2020-11-17 11:02:39-05:00,Cell Young 24 Day 229 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,walk and swipe,2020-11-17 11:06:50-05:00,2020-11-17 11:07:50-05:00,Cell Young 24 Day 233 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+224,Young 24,session 2,walk and swipe,2020-11-17 11:08:29-05:00,2020-11-17 11:09:30-05:00,Cell Young 24 Day 234 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+224,Young 24,session 2,walk and swipe,2020-11-17 11:09:58-05:00,2020-11-17 11:10:58-05:00,Cell Young 24 Day 235 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 1,sit and swipe,2020-11-10 11:12:56-05:00,2020-11-10 11:13:56-05:00,Cell Young 25 Day 123 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 1,sit and swipe,2020-11-10 11:14:17-05:00,2020-11-10 11:15:18-05:00,Cell Young 25 Day 124 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 1,sit and swipe,2020-11-10 11:15:38-05:00,2020-11-10 11:16:39-05:00,Cell Young 25 Day 125 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 1,sit and swipe,2020-11-10 11:21:29-05:00,2020-11-10 11:22:29-05:00,Cell Young 25 Day 129 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 1,sit and swipe,2020-11-10 11:22:50-05:00,2020-11-10 11:23:50-05:00,Cell Young 25 Day 130 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 1,sit and swipe,2020-11-10 11:24:11-05:00,2020-11-10 11:25:12-05:00,Cell Young 25 Day 131 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 1,walk and swipe,2020-11-10 11:08:32-05:00,2020-11-10 11:09:33-05:00,Cell Young 25 Day 120 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 1,walk and swipe,2020-11-10 11:10:02-05:00,2020-11-10 11:11:02-05:00,Cell Young 25 Day 121 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 1,walk and swipe,2020-11-10 11:11:22-05:00,2020-11-10 11:12:22-05:00,Cell Young 25 Day 122 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 1,walk and swipe,2020-11-10 11:17:10-05:00,2020-11-10 11:18:10-05:00,Cell Young 25 Day 126 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 1,walk and swipe,2020-11-10 11:18:31-05:00,2020-11-10 11:19:32-05:00,Cell Young 25 Day 127 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 1,walk and swipe,2020-11-10 11:19:55-05:00,2020-11-10 11:20:56-05:00,Cell Young 25 Day 128 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 2,sit and swipe,2020-11-24 09:44:52-05:00,2020-11-24 09:45:52-05:00,Cell Young 25 Day 204 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,sit and swipe,2020-11-24 09:46:29-05:00,2020-11-24 09:47:29-05:00,Cell Young 25 Day 205 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,sit and swipe,2020-11-24 09:47:50-05:00,2020-11-24 09:48:50-05:00,Cell Young 25 Day 206 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,sit and swipe,2020-11-24 09:53:31-05:00,2020-11-24 09:54:31-05:00,Cell Young 25 Day 210 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,sit and swipe,2020-11-24 09:54:46-05:00,2020-11-24 09:55:46-05:00,Cell Young 25 Day 211 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,sit and swipe,2020-11-24 09:56:02-05:00,2020-11-24 09:57:02-05:00,Cell Young 25 Day 212 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,walk and swipe,2020-11-24 09:49:09-05:00,2020-11-24 09:50:10-05:00,Cell Young 25 Day 207 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 2,walk and swipe,2020-11-24 09:50:25-05:00,2020-11-24 09:51:25-05:00,Cell Young 25 Day 208 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,walk and swipe,2020-11-24 09:52:06-05:00,2020-11-24 09:53:07-05:00,Cell Young 25 Day 209 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+232,Young 25,session 2,walk and swipe,2020-11-24 09:57:23-05:00,2020-11-24 09:58:23-05:00,Cell Young 25 Day 213 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,walk and swipe,2020-11-24 09:58:41-05:00,2020-11-24 09:59:41-05:00,Cell Young 25 Day 214 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+232,Young 25,session 2,walk and swipe,2020-11-24 09:59:58-05:00,2020-11-24 10:00:58-05:00,Cell Young 25 Day 215 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+240,Young 26,session 1,sit and swipe,2020-11-13 14:09:49-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,sit and swipe,2020-11-13 14:11:29-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,sit and swipe,2020-11-13 14:13:31-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,sit and swipe,2020-11-13 14:20:34-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,sit and swipe,2020-11-13 14:23:04-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,sit and swipe,2020-11-13 14:24:35-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,sit and swipe,2020-11-13 14:29:28-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,walk and swipe,2020-11-13 14:03:36-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,walk and swipe,2020-11-13 14:05:43-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,walk and swipe,2020-11-13 14:07:18-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,walk and swipe,2020-11-13 14:15:42-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,walk and swipe,2020-11-13 14:17:09-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 1,walk and swipe,2020-11-13 14:18:38-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,sit and swipe,2020-11-20 14:31:23-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,sit and swipe,2020-11-20 14:32:41-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,sit and swipe,2020-11-20 14:34:05-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,sit and swipe,2020-11-20 14:35:37-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,sit and swipe,2020-11-20 14:43:26-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,sit and swipe,2020-11-20 14:44:39-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,sit and swipe,2020-11-20 14:45:55-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:37:20-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:39:01-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:40:20-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:41:35-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:47:41-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:48:55-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:50:11-05:00,,,No match within ±2 minutes,60.0
+240,Young 26,session 2,walk and swipe,2020-11-20 14:51:27-05:00,,,No match within ±2 minutes,60.0
+257,Young 27,session 1,sit and swipe,2020-11-13 15:57:50-05:00,2020-11-13 15:58:50-05:00,Cell Young 27 Day 108 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,sit and swipe,2020-11-13 15:59:13-05:00,2020-11-13 16:00:13-05:00,Cell Young 27 Day 109 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,sit and swipe,2020-11-13 16:00:35-05:00,2020-11-13 16:01:35-05:00,Cell Young 27 Day 110 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,sit and swipe,2020-11-13 16:08:22-05:00,2020-11-13 16:09:22-05:00,Cell Young 27 Day 115 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,sit and swipe,2020-11-13 16:09:51-05:00,2020-11-13 16:10:51-05:00,Cell Young 27 Day 116 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,sit and swipe,2020-11-13 16:11:14-05:00,2020-11-13 16:12:14-05:00,Cell Young 27 Day 117 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,sit and swipe,2020-11-13 16:12:39-05:00,2020-11-13 16:13:39-05:00,Cell Young 27 Day 118 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,walk and swipe,2020-11-13 15:51:39-05:00,2020-11-13 15:52:39-05:00,Cell Young 27 Day 104 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,walk and swipe,2020-11-13 15:53:26-05:00,2020-11-13 15:54:26-05:00,Cell Young 27 Day 105 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,walk and swipe,2020-11-13 15:54:50-05:00,2020-11-13 15:55:50-05:00,Cell Young 27 Day 106 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,walk and swipe,2020-11-13 15:56:20-05:00,2020-11-13 15:57:20-05:00,Cell Young 27 Day 107 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,walk and swipe,2020-11-13 16:02:08-05:00,2020-11-13 16:03:08-05:00,Cell Young 27 Day 111 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 1,walk and swipe,2020-11-13 16:03:32-05:00,2020-11-13 16:04:33-05:00,Cell Young 27 Day 112 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+257,Young 27,session 1,walk and swipe,2020-11-13 16:04:59-05:00,2020-11-13 16:05:59-05:00,Cell Young 27 Day 113 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,sit and swipe,2020-11-20 13:20:50-05:00,2020-11-20 13:21:50-05:00,Cell Young 27 Day 220 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,sit and swipe,2020-11-20 13:22:07-05:00,2020-11-20 13:23:07-05:00,Cell Young 27 Day 221 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,sit and swipe,2020-11-20 13:23:24-05:00,2020-11-20 13:24:25-05:00,Cell Young 27 Day 222 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+257,Young 27,session 2,sit and swipe,2020-11-20 13:29:25-05:00,2020-11-20 13:30:25-05:00,Cell Young 27 Day 226 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,sit and swipe,2020-11-20 13:30:42-05:00,2020-11-20 13:31:42-05:00,Cell Young 27 Day 227 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,sit and swipe,2020-11-20 13:31:58-05:00,2020-11-20 13:32:58-05:00,Cell Young 27 Day 228 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,walk and swipe,2020-11-20 13:24:57-05:00,2020-11-20 13:25:58-05:00,Cell Young 27 Day 223 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+257,Young 27,session 2,walk and swipe,2020-11-20 13:26:15-05:00,2020-11-20 13:27:15-05:00,Cell Young 27 Day 224 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,walk and swipe,2020-11-20 13:27:31-05:00,2020-11-20 13:28:31-05:00,Cell Young 27 Day 225 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,walk and swipe,2020-11-20 13:33:24-05:00,2020-11-20 13:34:24-05:00,Cell Young 27 Day 229 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,walk and swipe,2020-11-20 13:34:40-05:00,2020-11-20 13:35:40-05:00,Cell Young 27 Day 230 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+257,Young 27,session 2,walk and swipe,2020-11-20 13:35:55-05:00,2020-11-20 13:36:55-05:00,Cell Young 27 Day 231 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+265,Young 28,session 1,sit and swipe,2020-11-16 08:12:19-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,sit and swipe,2020-11-16 08:13:47-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,sit and swipe,2020-11-16 08:15:06-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,sit and swipe,2020-11-16 08:20:53-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,sit and swipe,2020-11-16 08:22:11-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,sit and swipe,2020-11-16 08:23:32-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,walk and swipe,2020-11-16 08:16:52-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,walk and swipe,2020-11-16 08:18:13-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,walk and swipe,2020-11-16 08:19:29-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,walk and swipe,2020-11-16 08:24:56-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,walk and swipe,2020-11-16 08:26:13-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 1,walk and swipe,2020-11-16 08:27:33-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,sit and swipe,2020-12-04 09:21:14-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,sit and swipe,2020-12-04 09:22:26-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,sit and swipe,2020-12-04 09:23:41-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,sit and swipe,2020-12-04 09:29:19-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,sit and swipe,2020-12-04 09:30:33-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,sit and swipe,2020-12-04 09:31:44-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,walk and swipe,2020-12-04 09:16:39-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,walk and swipe,2020-12-04 09:17:50-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,walk and swipe,2020-12-04 09:19:02-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,walk and swipe,2020-12-04 09:25:18-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,walk and swipe,2020-12-04 09:26:33-05:00,,,No match within ±2 minutes,60.0
+265,Young 28,session 2,walk and swipe,2020-12-04 09:27:45-05:00,,,No match within ±2 minutes,60.0
+273,Young 29,session 1,sit and swipe,2020-11-16 11:19:14-05:00,2020-11-16 11:20:15-05:00,Cell Young 29 Day 122 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+273,Young 29,session 1,sit and swipe,2020-11-16 11:20:31-05:00,2020-11-16 11:21:31-05:00,Cell Young 29 Day 123 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 1,sit and swipe,2020-11-16 11:21:46-05:00,2020-11-16 11:22:46-05:00,Cell Young 29 Day 124 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 1,sit and swipe,2020-11-16 11:27:02-05:00,2020-11-16 11:28:01-05:00,Cell Young 29 Day 128 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+273,Young 29,session 1,sit and swipe,2020-11-16 11:28:15-05:00,2020-11-16 11:29:15-05:00,Cell Young 29 Day 129 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 1,sit and swipe,2020-11-16 11:31:10-05:00,2020-11-16 11:32:09-05:00,Cell Young 29 Day 131 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+273,Young 29,session 1,walk and swipe,2020-11-16 11:15:13-05:00,2020-11-16 11:16:13-05:00,Cell Young 29 Day 119 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 1,walk and swipe,2020-11-16 11:16:31-05:00,2020-11-16 11:17:30-05:00,Cell Young 29 Day 120 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+273,Young 29,session 1,walk and swipe,2020-11-16 11:17:52-05:00,2020-11-16 11:18:52-05:00,Cell Young 29 Day 121 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 1,walk and swipe,2020-11-16 11:23:05-05:00,2020-11-16 11:24:05-05:00,Cell Young 29 Day 125 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 1,walk and swipe,2020-11-16 11:24:23-05:00,2020-11-16 11:25:24-05:00,Cell Young 29 Day 126 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+273,Young 29,session 1,walk and swipe,2020-11-16 11:25:40-05:00,2020-11-16 11:26:40-05:00,Cell Young 29 Day 127 walk and swipe.csv,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,sit and swipe,2020-11-20 09:27:08-05:00,2020-11-20 09:28:08-05:00,Cell young 29 Day 221 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,sit and swipe,2020-11-20 09:28:20-05:00,2020-11-20 09:29:20-05:00,Cell young 29 Day 222 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,sit and swipe,2020-11-20 09:29:33-05:00,2020-11-20 09:30:34-05:00,Cell young 29 Day 223 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+273,Young 29,session 2,sit and swipe,2020-11-20 09:34:42-05:00,2020-11-20 09:35:43-05:00,Cell young 29 Day 227 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+273,Young 29,session 2,sit and swipe,2020-11-20 09:35:54-05:00,2020-11-20 09:36:54-05:00,Cell young 29 Day 228 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,sit and swipe,2020-11-20 09:37:08-05:00,2020-11-20 09:38:08-05:00,Cell young 29 Day 229 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,walk and swipe,2020-11-20 09:30:54-05:00,2020-11-20 09:31:53-05:00,Cell young 29 Day 224 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+273,Young 29,session 2,walk and swipe,2020-11-20 09:32:05-05:00,2020-11-20 09:33:05-05:00,Cell young 29 Day 225 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,walk and swipe,2020-11-20 09:33:18-05:00,2020-11-20 09:34:18-05:00,Cell young 29 Day 226 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,walk and swipe,2020-11-20 09:38:33-05:00,2020-11-20 09:39:33-05:00,Cell young 29 Day 230 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,walk and swipe,2020-11-20 09:39:53-05:00,2020-11-20 09:40:53-05:00,Cell young 29 Day 231 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+273,Young 29,session 2,walk and swipe,2020-11-20 09:41:08-05:00,2020-11-20 09:42:08-05:00,Cell young 29 Day 232 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,sit and swipe,2020-11-17 08:46:05-05:00,2020-11-17 08:47:05-05:00,Cell Young 30 Day 104 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,sit and swipe,2020-11-17 08:48:08-05:00,2020-11-17 08:49:08-05:00,Cell Young 30 Day 105 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,sit and swipe,2020-11-17 08:49:27-05:00,2020-11-17 08:50:26-05:00,Cell Young 30 Day 106 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+281,Young 30,session 1,sit and swipe,2020-11-17 08:58:34-05:00,2020-11-17 08:59:34-05:00,Cell Young 30 Day 111 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,sit and swipe,2020-11-17 08:59:49-05:00,2020-11-17 09:00:49-05:00,Cell Young 30 Day 112 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,sit and swipe,2020-11-17 09:01:13-05:00,2020-11-17 09:02:14-05:00,Cell Young 30 Day 113 sit and swipe,Matched with time difference of 61.0 seconds,61.0
+281,Young 30,session 1,walk and swipe,2020-11-17 08:51:22-05:00,2020-11-17 08:52:22-05:00,Cell Young 30 Day 107 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,walk and swipe,2020-11-17 08:52:54-05:00,2020-11-17 08:53:54-05:00,Cell Young 30 Day 108 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,walk and swipe,2020-11-17 08:54:52-05:00,2020-11-17 08:55:52-05:00,Cell Young 30 Day 109 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,walk and swipe,2020-11-17 08:57:02-05:00,2020-11-17 08:58:02-05:00,Cell Young 30 Day 110 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,walk and swipe,2020-11-17 09:02:36-05:00,2020-11-17 09:03:36-05:00,Cell Young 30 Day 114 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 1,walk and swipe,2020-11-17 09:03:53-05:00,2020-11-17 09:04:54-05:00,Cell Young 30 Day 115 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+281,Young 30,session 1,walk and swipe,2020-11-17 09:05:12-05:00,,,No match within ±2 minutes,60.0
+281,Young 30,session 1,walk and swipe,2020-11-17 09:06:34-05:00,2020-11-17 09:07:34-05:00,Cell Young 30 Day 117 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,sit and swipe,2020-11-24 08:49:13-05:00,2020-11-24 08:50:13-05:00,Cell Young 30 day 220 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,sit and swipe,2020-11-24 08:50:26-05:00,2020-11-24 08:51:26-05:00,Cell Young 30 day 221 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,sit and swipe,2020-11-24 08:51:40-05:00,2020-11-24 08:52:40-05:00,Cell Young 30 day 222 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,sit and swipe,2020-11-24 08:56:54-05:00,2020-11-24 08:57:54-05:00,Cell Young 30 day 226 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,sit and swipe,2020-11-24 08:58:06-05:00,2020-11-24 08:59:07-05:00,Cell Young 30 day 227 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+281,Young 30,session 2,sit and swipe,2020-11-24 08:59:22-05:00,2020-11-24 09:00:23-05:00,Cell Young 30 day 228 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+281,Young 30,session 2,walk and swipe,2020-11-24 08:52:59-05:00,2020-11-24 08:53:59-05:00,Cell Young 30 day 223 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,walk and swipe,2020-11-24 08:54:11-05:00,2020-11-24 08:55:11-05:00,Cell Young 30 day 224 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,walk and swipe,2020-11-24 08:55:29-05:00,2020-11-24 08:56:29-05:00,Cell Young 30 day 225 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,walk and swipe,2020-11-24 09:00:43-05:00,2020-11-24 09:01:42-05:00,Cell Young 30 day 229 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+281,Young 30,session 2,walk and swipe,2020-11-24 09:01:53-05:00,2020-11-24 09:02:53-05:00,Cell Young 30 day 230 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+281,Young 30,session 2,walk and swipe,2020-11-24 09:03:10-05:00,2020-11-24 09:04:10-05:00,Cell Young 30 day 231 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+299,Young 31,session 1,sit and swipe,2020-11-20 11:54:57-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,sit and swipe,2020-11-20 11:56:12-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,sit and swipe,2020-11-20 11:57:22-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,sit and swipe,2020-11-20 12:03:00-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,sit and swipe,2020-11-20 12:04:02-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,sit and swipe,2020-11-20 12:05:40-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,sit and swipe,2020-11-20 12:08:57-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,walk and swipe,2020-11-20 11:48:47-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,walk and swipe,2020-11-20 11:50:14-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,walk and swipe,2020-11-20 11:51:30-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,walk and swipe,2020-11-20 11:53:00-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,walk and swipe,2020-11-20 11:58:57-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,walk and swipe,2020-11-20 12:00:12-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 1,walk and swipe,2020-11-20 12:01:25-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,sit and swipe,2020-12-04 11:19:14-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,sit and swipe,2020-12-04 11:20:25-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,sit and swipe,2020-12-04 11:21:35-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,sit and swipe,2020-12-04 11:27:13-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,sit and swipe,2020-12-04 11:28:25-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,sit and swipe,2020-12-04 11:29:41-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,walk and swipe,2020-12-04 11:15:14-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,walk and swipe,2020-12-04 11:16:27-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,walk and swipe,2020-12-04 11:17:40-05:00,,,No match within ±2 minutes,61.0
+299,Young 31,session 2,walk and swipe,2020-12-04 11:23:08-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,walk and swipe,2020-12-04 11:24:21-05:00,,,No match within ±2 minutes,60.0
+299,Young 31,session 2,walk and swipe,2020-12-04 11:25:37-05:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,sit and swipe,2019-06-25 17:22:40-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,sit and swipe,2019-06-25 17:24:04-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,sit and swipe,2019-06-25 17:25:25-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,sit and swipe,2019-06-25 17:31:05-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,sit and swipe,2019-06-25 17:33:01-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,sit and swipe,2019-06-25 17:34:23-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,walk and swipe,2019-06-25 17:18:23-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,walk and swipe,2019-06-25 17:19:46-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,walk and swipe,2019-06-25 17:21:06-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,walk and swipe,2019-06-25 17:26:54-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,walk and swipe,2019-06-25 17:28:10-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 1,walk and swipe,2019-06-25 17:29:29-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,sit and swipe,2019-06-26 13:52:07-04:00,,,No match within ±2 minutes,59.0
+307,Young 04,session 2,sit and swipe,2019-06-26 13:53:26-04:00,,,No match within ±2 minutes,59.0
+307,Young 04,session 2,sit and swipe,2019-06-26 13:54:43-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,sit and swipe,2019-06-26 14:00:49-04:00,,,No match within ±2 minutes,23.0
+307,Young 04,session 2,sit and swipe,2019-06-26 14:01:32-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,sit and swipe,2019-06-26 14:03:42-04:00,,,No match within ±2 minutes,8.0
+307,Young 04,session 2,walk and swipe,2019-06-26 13:47:46-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,walk and swipe,2019-06-26 13:49:15-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,walk and swipe,2019-06-26 13:50:36-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,walk and swipe,2019-06-26 13:56:12-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,walk and swipe,2019-06-26 13:57:29-04:00,,,No match within ±2 minutes,60.0
+307,Young 04,session 2,walk and swipe,2019-06-26 13:58:47-04:00,,,No match within ±2 minutes,59.0
+3111,Young 01,session 1,sit and swipe,2019-06-20 15:32:44-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,sit and swipe,2019-06-20 15:34:13-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,sit and swipe,2019-06-20 15:35:26-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,sit and swipe,2019-06-20 15:41:10-04:00,,,No match within ±2 minutes,59.0
+3111,Young 01,session 1,sit and swipe,2019-06-20 15:42:36-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,sit and swipe,2019-06-20 15:43:54-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,walk and swipe,2019-06-20 15:36:58-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,walk and swipe,2019-06-20 15:38:14-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,walk and swipe,2019-06-20 15:39:34-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,walk and swipe,2019-06-20 15:45:20-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,walk and swipe,2019-06-20 15:46:38-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 1,walk and swipe,2019-06-20 15:47:56-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 09:53:26-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 09:53:26-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 09:54:56-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 09:56:13-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 10:05:37-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 10:05:37-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 10:06:52-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,sit and swipe,2019-06-21 10:08:12-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 09:54:56-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 09:56:13-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 09:57:43-04:00,2019-06-21 09:58:46-04:00,Walk and Swipe01.csv,Matched with time difference of 63.0 seconds,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 09:59:06-04:00,2019-06-21 10:00:09-04:00,Walk and Swipe02.csv,Matched with time difference of 63.0 seconds,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 10:06:52-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 10:08:12-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 10:10:28-04:00,,,No match within ±2 minutes,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 10:15:40-04:00,2019-06-21 10:16:41-04:00,Walk and Swipe05.csv,Matched with time difference of 61.0 seconds,60.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 10:17:15-04:00,2019-06-21 10:18:05-04:00,Walk and Swipe06.csv,Matched with time difference of 50.0 seconds,49.0
+3111,Young 01,session 2 new,walk and swipe,2019-06-21 10:18:16-04:00,2019-06-21 10:19:17-04:00,Walk and Swipe07.csv,Matched with time difference of 61.0 seconds,60.0
+315,Young 32,session 1,sit and swipe,2020-11-23 12:17:34-05:00,2020-11-23 12:18:34-05:00,Cell Young 32 Day 118 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 1,sit and swipe,2020-11-23 12:18:52-05:00,2020-11-23 12:19:51-05:00,Cell Young 32 Day 119 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+315,Young 32,session 1,sit and swipe,2020-11-23 12:20:13-05:00,2020-11-23 12:21:12-05:00,Cell Young 32 Day 120 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+315,Young 32,session 1,sit and swipe,2020-11-23 12:26:27-05:00,2020-11-23 12:27:27-05:00,Cell Young 32 Day 124 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 1,sit and swipe,2020-11-23 12:27:44-05:00,2020-11-23 12:28:44-05:00,Cell Young 32 Day 125 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 1,sit and swipe,2020-11-23 12:29:03-05:00,2020-11-23 12:30:03-05:00,Cell Young 32 Day 126 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 1,walk and swipe,2020-11-23 12:21:37-05:00,2020-11-23 12:22:38-05:00,Cell Young 32 Day 121 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+315,Young 32,session 1,walk and swipe,2020-11-23 12:23:43-05:00,2020-11-23 12:24:43-05:00,Cell Young 32 Day 122 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 1,walk and swipe,2020-11-23 12:25:01-05:00,2020-11-23 12:26:02-05:00,Cell Young 32 Day 123 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+315,Young 32,session 1,walk and swipe,2020-11-23 12:30:41-05:00,2020-11-23 12:31:41-05:00,Cell Young 32 Day 127 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 1,walk and swipe,2020-11-23 12:31:58-05:00,2020-11-23 12:32:58-05:00,Cell Young 32 Day 128 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 1,walk and swipe,2020-11-23 12:33:17-05:00,2020-11-23 12:34:17-05:00,Cell Young 32 Day 129 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,sit and swipe,2020-11-24 11:23:35-05:00,2020-11-24 11:24:34-05:00,Cell Young 32 Day 206 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+315,Young 32,session 2,sit and swipe,2020-11-24 11:24:52-05:00,2020-11-24 11:25:52-05:00,Cell Young 32 Day 207 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,sit and swipe,2020-11-24 11:26:10-05:00,2020-11-24 11:27:10-05:00,Cell Young 32 Day 208 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,sit and swipe,2020-11-24 11:31:54-05:00,2020-11-24 11:32:54-05:00,Cell Young 32 Day 212 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,sit and swipe,2020-11-24 11:33:10-05:00,2020-11-24 11:34:10-05:00,Cell Young 32 Day 213 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,sit and swipe,2020-11-24 11:34:33-05:00,2020-11-24 11:35:33-05:00,Cell Young 32 Day 214 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,walk and swipe,2020-11-24 11:27:32-05:00,2020-11-24 11:28:32-05:00,Cell Young 32 Day 209 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,walk and swipe,2020-11-24 11:28:48-05:00,2020-11-24 11:29:48-05:00,Cell Young 32 Day 210 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,walk and swipe,2020-11-24 11:30:05-05:00,2020-11-24 11:31:05-05:00,Cell Young 32 Day 211 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,walk and swipe,2020-11-24 11:35:54-05:00,2020-11-24 11:36:54-05:00,Cell Young 32 Day 215 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,walk and swipe,2020-11-24 11:37:11-05:00,2020-11-24 11:38:11-05:00,Cell Young 32 Day 216 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+315,Young 32,session 2,walk and swipe,2020-11-24 11:38:27-05:00,2020-11-24 11:39:27-05:00,Cell Young 32 Day 217 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:41:18-05:00,2020-12-04 15:42:18-05:00,Cell Young 33 Day 104 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:42:32-05:00,,,No match within ±2 minutes,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:43:46-05:00,,,No match within ±2 minutes,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:44:59-05:00,2020-12-04 15:45:59-05:00,Cell Young 33 Day 107 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:46:25-05:00,2020-12-04 15:47:25-05:00,Cell Young 33 Day 108 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:52:12-05:00,2020-12-04 15:53:12-05:00,Cell Young 33 Day 112 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:53:26-05:00,2020-12-04 15:54:26-05:00,Cell Young 33 Day 113 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,sit and swipe,2020-12-04 15:54:45-05:00,2020-12-04 15:55:46-05:00,Cell Young 33 Day 114 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+323,Young 33,session 1,walk and swipe,2020-12-04 15:48:11-05:00,2020-12-04 15:49:11-05:00,Cell Young 33 Day 109 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,walk and swipe,2020-12-04 15:49:26-05:00,2020-12-04 15:50:26-05:00,Cell Young 33 Day 110 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,walk and swipe,2020-12-04 15:50:41-05:00,2020-12-04 15:51:41-05:00,Cell Young 33 Day 111 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,walk and swipe,2020-12-04 15:56:37-05:00,2020-12-04 15:57:37-05:00,Cell Young 33 Day 115 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,walk and swipe,2020-12-04 15:57:49-05:00,2020-12-04 15:58:49-05:00,Cell Young 33 Day 116 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 1,walk and swipe,2020-12-04 15:59:06-05:00,2020-12-04 16:00:06-05:00,Cell Young 33 Day 117 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:06:03-05:00,,,No match within ±2 minutes,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:07:18-05:00,,,No match within ±2 minutes,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:08:33-05:00,,,No match within ±2 minutes,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:32:33-05:00,2020-12-11 15:33:33-05:00,Cell Young 33 day 227 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:33:49-05:00,2020-12-11 15:34:49-05:00,Cell Young 33 day 228 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:35:03-05:00,2020-12-11 15:36:06-05:00,Cell Young 33 day 229 sit and swipe,Matched with time difference of 63.0 seconds,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:40:56-05:00,2020-12-11 15:41:56-05:00,Cell Young 33 day 233 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:42:09-05:00,2020-12-11 15:43:09-05:00,Cell Young 33 day 234 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,sit and swipe,2020-12-11 15:43:27-05:00,2020-12-11 15:44:26-05:00,Cell Young 33 day 235 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+323,Young 33,session 2,walk and swipe,2020-12-11 15:27:16-05:00,2020-12-11 15:28:16-05:00,Cell Young 33 day 223 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,walk and swipe,2020-12-11 15:28:29-05:00,2020-12-11 15:29:29-05:00,Cell Young 33 day 224 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,walk and swipe,2020-12-11 15:29:42-05:00,2020-12-11 15:30:42-05:00,Cell Young 33 day 225 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,walk and swipe,2020-12-11 15:31:00-05:00,2020-12-11 15:32:00-05:00,Cell Young 33 day 226 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,walk and swipe,2020-12-11 15:36:50-05:00,2020-12-11 15:37:49-05:00,Cell Young 33 day 230 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+323,Young 33,session 2,walk and swipe,2020-12-11 15:38:03-05:00,2020-12-11 15:39:03-05:00,Cell Young 33 day 231 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+323,Young 33,session 2,walk and swipe,2020-12-11 15:39:16-05:00,2020-12-11 15:40:16-05:00,Cell Young 33 day 232 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+331,Young 34 ,session 1,sit and swipe,2020-12-04 14:01:26-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,sit and swipe,2020-12-04 14:02:42-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,sit and swipe,2020-12-04 14:03:58-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,sit and swipe,2020-12-04 14:05:12-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,sit and swipe,2020-12-04 14:11:04-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,sit and swipe,2020-12-04 14:12:19-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,sit and swipe,2020-12-04 14:13:36-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,walk and swipe,2020-12-04 14:06:43-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,walk and swipe,2020-12-04 14:07:59-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,walk and swipe,2020-12-04 14:09:15-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,walk and swipe,2020-12-04 14:15:05-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,walk and swipe,2020-12-04 14:16:21-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 1,walk and swipe,2020-12-04 14:17:36-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,sit and swipe,2020-12-15 09:34:22-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,sit and swipe,2020-12-15 09:35:35-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,sit and swipe,2020-12-15 09:39:42-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,sit and swipe,2020-12-15 09:45:36-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,sit and swipe,2020-12-15 09:47:10-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,sit and swipe,2020-12-15 09:48:25-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,walk and swipe,2020-12-15 09:29:00-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,walk and swipe,2020-12-15 09:30:13-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,walk and swipe,2020-12-15 09:31:28-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,walk and swipe,2020-12-15 09:32:41-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,walk and swipe,2020-12-15 09:41:11-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,walk and swipe,2020-12-15 09:42:22-05:00,,,No match within ±2 minutes,60.0
+331,Young 34 ,session 2,walk and swipe,2020-12-15 09:44:06-05:00,,,No match within ±2 minutes,60.0
+349,Young 35,session 1,sit and swipe,2020-12-08 09:11:00-05:00,2020-12-08 09:12:00-05:00,Cell Young 35 Day 122 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,sit and swipe,2020-12-08 09:12:26-05:00,2020-12-08 09:13:25-05:00,Cell Young 35 Day 123 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+349,Young 35,session 1,sit and swipe,2020-12-08 09:13:37-05:00,2020-12-08 09:14:37-05:00,Cell Young 35 Day 124 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,sit and swipe,2020-12-08 09:19:26-05:00,2020-12-08 09:20:25-05:00,Cell Young 35 Day 128 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+349,Young 35,session 1,sit and swipe,2020-12-08 09:20:38-05:00,2020-12-08 09:21:38-05:00,Cell Young 35 Day 129 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,sit and swipe,2020-12-08 09:21:49-05:00,2020-12-08 09:22:49-05:00,Cell Young 35 Day 130 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,walk and swipe,2020-12-08 09:15:09-05:00,2020-12-08 09:16:09-05:00,Cell Young 35 Day 125 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,walk and swipe,2020-12-08 09:16:34-05:00,2020-12-08 09:17:34-05:00,Cell Young 35 Day 126 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,walk and swipe,2020-12-08 09:17:54-05:00,2020-12-08 09:18:54-05:00,Cell Young 35 Day 127 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,walk and swipe,2020-12-08 09:23:17-05:00,2020-12-08 09:24:17-05:00,Cell Young 35 Day 131 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,walk and swipe,2020-12-08 09:24:30-05:00,2020-12-08 09:25:30-05:00,Cell Young 35 Day 132 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 1,walk and swipe,2020-12-08 09:25:43-05:00,2020-12-08 09:26:43-05:00,Cell Young 35 Day 133 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,sit and swipe,2020-12-11 09:10:30-05:00,2020-12-11 09:11:29-05:00,Cell young 35 Day 208 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+349,Young 35,session 2,sit and swipe,2020-12-11 09:11:42-05:00,2020-12-11 09:12:42-05:00,Cell young 35 Day 209 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,sit and swipe,2020-12-11 09:12:55-05:00,2020-12-11 09:13:55-05:00,Cell young 35 Day 210 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,sit and swipe,2020-12-11 09:18:26-05:00,2020-12-11 09:19:26-05:00,Cell young 35 Day 214 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,sit and swipe,2020-12-11 09:19:40-05:00,2020-12-11 09:20:40-05:00,Cell young 35 Day 215 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,sit and swipe,2020-12-11 09:20:52-05:00,2020-12-11 09:21:52-05:00,Cell young 35 Day 216 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,walk and swipe,2020-12-11 09:05:12-05:00,2020-12-11 09:06:12-05:00,Cell young 35 Day 204 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,walk and swipe,2020-12-11 09:06:31-05:00,2020-12-11 09:07:31-05:00,Cell young 35 Day 205 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,walk and swipe,2020-12-11 09:07:44-05:00,2020-12-11 09:08:43-05:00,Cell young 35 Day 206 walk and swipe,Matched with time difference of 59.0 seconds,59.0
+349,Young 35,session 2,walk and swipe,2020-12-11 09:08:57-05:00,2020-12-11 09:09:56-05:00,Cell young 35 Day 207 walk and swipe,Matched with time difference of 59.0 seconds,60.0
+349,Young 35,session 2,walk and swipe,2020-12-11 09:14:27-05:00,2020-12-11 09:15:27-05:00,Cell young 35 Day 211 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,walk and swipe,2020-12-11 09:15:39-05:00,2020-12-11 09:16:39-05:00,Cell young 35 Day 212 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+349,Young 35,session 2,walk and swipe,2020-12-11 09:16:53-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,sit and swipe,2020-12-08 10:33:26-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,sit and swipe,2020-12-08 10:34:37-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,sit and swipe,2020-12-08 10:35:47-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,sit and swipe,2020-12-08 10:42:16-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,sit and swipe,2020-12-08 10:43:28-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,sit and swipe,2020-12-08 10:44:44-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,walk and swipe,2020-12-08 10:27:54-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,walk and swipe,2020-12-08 10:29:11-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,walk and swipe,2020-12-08 10:30:31-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,walk and swipe,2020-12-08 10:31:42-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,walk and swipe,2020-12-08 10:37:18-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,walk and swipe,2020-12-08 10:38:59-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 1,walk and swipe,2020-12-08 10:40:44-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,sit and swipe,2020-12-11 10:49:16-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,sit and swipe,2020-12-11 10:50:30-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,sit and swipe,2020-12-11 10:51:45-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,sit and swipe,2020-12-11 10:57:42-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,sit and swipe,2020-12-11 10:58:57-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,sit and swipe,2020-12-11 11:00:11-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,walk and swipe,2020-12-11 10:43:18-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,walk and swipe,2020-12-11 10:44:38-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,walk and swipe,2020-12-11 10:45:52-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,walk and swipe,2020-12-11 10:47:07-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,walk and swipe,2020-12-11 10:53:26-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,walk and swipe,2020-12-11 10:54:44-05:00,,,No match within ±2 minutes,60.0
+356,Young 36,session 2,walk and swipe,2020-12-11 10:55:59-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,sit and swipe,2020-12-08 13:40:51-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,sit and swipe,2020-12-08 13:42:08-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,sit and swipe,2020-12-08 13:43:22-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,sit and swipe,2020-12-08 13:49:26-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,sit and swipe,2020-12-08 13:50:42-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,sit and swipe,2020-12-08 13:51:54-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,walk and swipe,2020-12-08 13:35:26-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,walk and swipe,2020-12-08 13:36:41-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,walk and swipe,2020-12-08 13:37:52-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,walk and swipe,2020-12-08 13:39:09-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,walk and swipe,2020-12-08 13:45:09-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,walk and swipe,2020-12-08 13:46:28-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 1,walk and swipe,2020-12-08 13:47:43-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,sit and swipe,2020-12-18 13:30:42-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,sit and swipe,2020-12-18 13:31:55-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,sit and swipe,2020-12-18 13:33:11-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,sit and swipe,2020-12-18 13:38:51-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,sit and swipe,2020-12-18 13:40:03-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,sit and swipe,2020-12-18 13:41:22-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,walk and swipe,2020-12-18 13:25:19-05:00,,,No match within ±2 minutes,61.0
+364,Young 37,session 2,walk and swipe,2020-12-18 13:26:37-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,walk and swipe,2020-12-18 13:27:49-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,walk and swipe,2020-12-18 13:29:02-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,walk and swipe,2020-12-18 13:34:48-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,walk and swipe,2020-12-18 13:36:01-05:00,,,No match within ±2 minutes,60.0
+364,Young 37,session 2,walk and swipe,2020-12-18 13:37:15-05:00,,,No match within ±2 minutes,60.0
+406,Young 07,session 1,sit and swipe,2020-01-13 10:42:42-05:00,2020-01-13 10:43:44-05:00,Cell 7 Day 105 sit and swipe,Matched with time difference of 62.0 seconds,60.0
+406,Young 07,session 1,sit and swipe,2020-01-13 10:45:37-05:00,2020-01-13 10:46:38-05:00,Cell 7 Day 107 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 1,sit and swipe,2020-01-13 10:47:43-05:00,2020-01-13 10:48:44-05:00,Cell 7 Day 108 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 1,sit and swipe,2020-01-13 10:53:30-05:00,2020-01-13 10:54:30-05:00,Cell 7 Day 112 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 1,sit and swipe,2020-01-13 10:54:46-05:00,2020-01-13 10:55:46-05:00,Cell 7 Day 113 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 1,sit and swipe,2020-01-13 10:56:01-05:00,2020-01-13 10:57:02-05:00,Cell 7 Day 114 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 1,walk and swipe,2020-01-13 10:49:16-05:00,2020-01-13 10:50:18-05:00,Cell 7 Day 109 walk and swipe,Matched with time difference of 62.0 seconds,60.0
+406,Young 07,session 1,walk and swipe,2020-01-13 10:50:41-05:00,2020-01-13 10:51:42-05:00,Cell 7 Day 110 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 1,walk and swipe,2020-01-13 10:51:59-05:00,2020-01-13 10:53:00-05:00,Cell 7 Day 111 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 1,walk and swipe,2020-01-13 10:57:28-05:00,2020-01-13 10:58:29-05:00,Cell 7 Day 115 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 1,walk and swipe,2020-01-13 11:04:53-05:00,2020-01-13 11:05:53-05:00,Cell 7 Day 118 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 1,walk and swipe,2020-01-13 11:06:20-05:00,2020-01-13 11:07:21-05:00,Cell 7 Day 119 walk and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 2,sit and swipe,2020-01-27 10:18:11-05:00,2020-01-27 10:19:11-05:00,Cell Young 07 Day 218 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,sit and swipe,2020-01-27 10:19:29-05:00,2020-01-27 10:20:29-05:00,Cell Young 07 Day 219 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,sit and swipe,2020-01-27 10:20:43-05:00,2020-01-27 10:21:43-05:00,Cell Young 07 Day 220 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,sit and swipe,2020-01-27 10:26:04-05:00,2020-01-27 10:27:05-05:00,Cell Young 07 Day 224 sit and swipe,Matched with time difference of 61.0 seconds,60.0
+406,Young 07,session 2,sit and swipe,2020-01-27 10:27:21-05:00,2020-01-27 10:28:21-05:00,Cell Young 07 Day 225 sit and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,sit and swipe,2020-01-27 10:28:35-05:00,2020-01-27 10:29:34-05:00,Cell Young 07 Day 226 sit and swipe,Matched with time difference of 59.0 seconds,60.0
+406,Young 07,session 2,walk and swipe,2020-01-27 10:22:06-05:00,2020-01-27 10:23:06-05:00,Cell Young 07 Day 221 walk and swipe use after frame 143 for right UE,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,walk and swipe,2020-01-27 10:23:22-05:00,2020-01-27 10:24:22-05:00,Cell Young 07 Day 222 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,walk and swipe,2020-01-27 10:24:37-05:00,2020-01-27 10:25:37-05:00,Cell Young 07 Day 223 walk and swipe UE flew-frame 995-1025,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,walk and swipe,2020-01-27 10:29:55-05:00,2020-01-27 10:30:55-05:00,Cell Young 07 Day 227 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,walk and swipe,2020-01-27 10:31:14-05:00,2020-01-27 10:32:14-05:00,Cell Young 07 Day 228 walk and swipe,Matched with time difference of 60.0 seconds,60.0
+406,Young 07,session 2,walk and swipe,2020-01-27 10:32:29-05:00,2020-01-27 10:33:29-05:00,Cell Young 07 Day 229 walk and swipe,Matched with time difference of 60.0 seconds,60.0
